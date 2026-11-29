@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-29",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 337,
+  "theme": null,
+  "content_markdown": "# The Cure for a Wandering Heart\n\n## Scripture\n\n“All we like sheep have gone astray; we have turned every one to his own way; and the LORD hath laid on him the iniquity of us all.” — Isaiah 53:6\n\n## Reflection\n\nMen are prone to wander, and we rarely wander dramatically. We drift. A little compromise here, a neglected prayer there, and soon we are following our own way while still calling it faithful. Isaiah names the root: we turn “every one to his own way.” That is the quiet rebellion beneath most of our failures—the assumption that we know best what our lives should look like.\n\nNotice the mercy in this verse. It does not end with our wandering. It ends with the LORD laying our iniquity on him. The sheep stray; the Shepherd pays. This is the gospel in one sentence: our self-directed way is forgiven because Another bore it. That truth does two things at once. It humbles us—we cannot excuse our drifting as harmless. And it frees us—we need not hide our wandering from the One who already carried it.\n\nPractically, this means we stop pretending we have no Shepherd. A man who knows he is prone to stray builds fences: regular repentance, honest brothers who can say “you’re drifting,” and time in the Word that reorients his own-way heart toward God’s way. The cross is not merely our rescue from sin’s penalty; it is our daily invitation to return. When you feel the pull to go your own way today, remember the Shepherd who took your wandering upon himself. Come back. He is not surprised, and he is not unwilling.\n\n## Prayer\n\nFather, we confess that we are prone to wander and to go our own way. Thank you that you laid our iniquity on Christ. Turn our hearts back to you today, and keep us near the Shepherd who bore our straying. Amen.\n\n## One-Line Application\n\nWhen you feel yourself drifting, return quickly to the Shepherd who bore your wandering.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
