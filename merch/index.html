@@ -331,7 +331,7 @@
 
   var SIZES = ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL', '4XL', 'OSFA'];
   // Placeholder photo per category until the product has its own photo in RunSheets (Merch Store > product > Photo URL).
-  var PLACEHOLDER_IMG = { 'T-Shirt': 'img/rsm-tee-black.jpg' };
+  var PLACEHOLDER_IMG = { 'T-Shirt': 'img/rsm-tee-black.jpg', 'Hat': 'img/rsm-hat-black.jpg' };
   function normalizeProduct(p) {
     var rank = function (z) { var i = SIZES.indexOf(z); return i < 0 ? 99 : i; };
     var vs = (p.variants || []).map(function (v) {
