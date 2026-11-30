@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-30",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 354,
+  "theme": null,
+  "content_markdown": "# The Strength of a Quiet Spirit\n\n## Scripture\n\n“Better a patient person than a warrior, one with self-control than one who takes a city.” — Proverbs 16:32\n\n## Reflection\n\nMost men are trained to measure strength by what they can conquer—projects, deadlines, arguments, rooms full of people. But Scripture quietly reverses the scoreboard. The patient man, the self-controlled man, outranks the one who takes a city. That is a striking claim, because taking a city is visible, celebrated, and remembered. Self-control is invisible, uncelebrated, and often unnoticed—even by the man exercising it.\n\nConsider where your strength is actually tested. It is rarely in the boardroom or the battlefield. It is in the moment your child interrupts your work for the fourth time, when a coworker takes credit for your effort, when the driver cuts you off and your blood rises, when your wife says something true and you would rather defend than listen. These small skirmishes are where the real war is won or lost. A man who cannot govern his own spirit will eventually wound the people he loves most, no matter how many external victories he stacks up.\n\nThe gospel reshapes this. Jesus, who had every right to summon legions, chose restraint—silent before His accusers, faithful in the face of betrayal. His self-control was not passivity; it was strength under command. That is the pattern for us. Patience is not weakness dressed up as virtue; it is power submitted to love. Ask yourself honestly: where is my spirit most easily provoked? That is your city to take—not by force, but by the quiet, daily surrender of your reactions to Christ. A guarded tongue and a steady temper are the marks of a man who has learned that true conquest begins within.\n\n## Prayer\n\nFather, we confess that our spirits are easily stirred and our patience thin. Teach us the strength of self-control, that our homes and workplaces would feel the calm of Your Spirit through us. Conform our reactions to the character of Jesus. Amen.\n\n## One-Line Application\n\nWin the battle within before you try to win the ones around you.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
