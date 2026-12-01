@@ -3,10 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gear &amp; Swag — Rock Solid Man</title>
-<meta name="description" content="Shirts, hats and gear from Rock Solid Man. Every purchase helps men find faith, brotherhood and purpose.">
-<meta property="og:title" content="Rock Solid Man — Gear &amp; Swag">
-<meta property="og:description" content="Shirts, hats and gear from Rock Solid Man.">
+<title>RSM Supply — The Official Rock Solid Man Store</title>
+<meta name="description" content="RSM Supply is the official store of Rock Solid Man. Tees, hoodies and hats that represent a brotherhood rooted in Christ. Wear your faith. Represent the brotherhood.">
+<meta property="og:title" content="RSM Supply — Rock Solid Man">
+<meta property="og:description" content="Wear your faith. Represent the brotherhood. Tees, hoodies and hats from Rock Solid Man.">
+<meta property="og:image" content="https://rocksolidman.org/merch/img/rsm-supply-banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://rocksolidman.org/merch/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,6 +21,21 @@
   body.cart-open { overflow: hidden; }
   [hidden] { display: none !important; }
 
+  .supply-hero { padding-top: var(--header-h); background: var(--stone-deep); border-bottom: 1px solid var(--line-green); }
+  .supply-hero__banner { display: block; width: 100%; height: auto; max-height: 520px; object-fit: cover; }
+  .supply-hero__text { text-align: center; padding: 2.6rem 1.5rem 3rem; }
+  .supply-hero h1 { font-family: var(--ff-display); font-weight: 400; font-size: clamp(2.8rem, 7.5vw, 5.4rem); line-height: .92; letter-spacing: .03em; color: var(--cream); margin: .6rem 0 .8rem; }
+  .supply-hero h1 em { font-style: normal; color: var(--copper-light); }
+  .supply-hero p { margin: 0 auto .9rem; max-width: 62ch; color: var(--text-muted); font-size: 1.02rem; line-height: 1.7; }
+  .supply-hero .supply-hero__tag { font-family: var(--ff-serif, 'Playfair Display', serif); font-style: italic; font-size: clamp(1.2rem, 2.6vw, 1.55rem); color: var(--cream-dark); margin-bottom: 1.3rem; }
+  .supply-hero .supply-hero__where { display: inline-flex; align-items: center; gap: .45rem; justify-content: center; text-align: left; font-size: .9rem; color: var(--cream-dark); margin-top: .6rem; padding: .55rem 1rem; border: 1px solid var(--line); border-radius: 999px; }
+  .supply-hero__where svg { width: 16px; height: 16px; color: var(--copper-light); flex: none; }
+  .supply-hero__where a { color: var(--green-light); }
+  .card__img { background: #fff; }
+  .card__views { position: absolute; right: .7rem; bottom: .7rem; display: flex; gap: .35rem; }
+  .card__views button { width: 46px; height: 46px; padding: 0; border-radius: 8px; border: 2px solid rgba(0,0,0,.12); background: #fff; cursor: pointer; overflow: hidden; }
+  .card__views button.is-on { border-color: var(--green-mid); }
+  .card__views img { width: 100%; height: 100%; object-fit: cover; }
   .shop { padding: 3rem 0 6rem; }
   .notice { border: 1px solid var(--line-green); background: rgba(45,90,59,.16); border-radius: 10px; padding: 1rem 1.25rem; margin-bottom: 2rem; color: var(--cream-dark); }
   .notice a { color: var(--green-light); }
@@ -140,10 +157,16 @@
 
 
 <main id="main">
-  <header class="rsm-page-hero">
-    <span class="rsm-eyebrow">Gear &amp; Swag</span>
-    <h1>Wear the <em>mission</em></h1>
-    <p>Shirts, hats and more from Rock Solid Man. Every purchase helps us reach more men with faith, brotherhood and purpose.</p>
+  <header class="supply-hero">
+    <img class="supply-hero__banner" src="img/rsm-supply-banner.jpg" width="1800" height="597" alt="RSM Supply — a gold cross over the mountains at sunrise">
+    <div class="rsm-wrap supply-hero__text">
+      <span class="rsm-eyebrow">The official store of Rock Solid Man</span>
+      <h1>Rock Solid Man <em>Supply</em></h1>
+      <p class="supply-hero__tag">Wear your faith. Represent the brotherhood.</p>
+      <p>Welcome to RSM Supply, the official online store of Rock Solid Man. Our merchandise is a way to represent a brotherhood rooted in Christ, spark meaningful conversations, and share the reminder that no man has to walk through life alone.</p>
+      <p>Whether you&rsquo;re shopping for yourself or picking up a gift for a brother, thank you for helping spread the mission of Rock Solid Man.</p>
+      <p class="supply-hero__where"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Pickup at <a href="https://maps.google.com/?q=Woodlands+Coffee+Roasters+%26+Cafe+Kathleen+GA" target="_blank" rel="noopener">Woodlands Coffee Roasters &amp; Cafe</a>, State Route 96, Kathleen, GA</span></p>
+    </div>
   </header>
 
   <section class="shop">
@@ -329,9 +352,12 @@
     });
   }
 
-  var SIZES = ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL', '4XL', 'OSFA'];
+  var SIZES = ['Kids', 'XS', 'S', 'M', 'L', 'XL', '2XL', '3XL', '4XL', 'OSFA'];
   // Placeholder photo per category until the product has its own photo in RunSheets (Merch Store > product > Photo URL).
   var PLACEHOLDER_IMG = { 'T-Shirt': 'img/rsm-tee-black.jpg', 'Hat': 'img/rsm-hat-black.jpg' };
+  // Extra views shown as thumbnails on the card, keyed by the product photo's file name.
+  var BACK_IMG = { 'rsm-tee-sand.jpg': 'img/rsm-tee-sand-back.jpg', 'rsm-tee-olive.jpg': 'img/rsm-tee-olive-back.jpg', 'rsm-hoodie-olive.jpg': 'img/rsm-hoodie-olive-back.jpg' };
+  function viewsOf(img) { var f = String(img || '').split('?')[0].split('/').pop(); return BACK_IMG[f] ? [img, BACK_IMG[f]] : [img]; }
   function normalizeProduct(p) {
     var rank = function (z) { var i = SIZES.indexOf(z); return i < 0 ? 99 : i; };
     var vs = (p.variants || []).map(function (v) {
@@ -356,7 +382,8 @@
       var cols = colorsOf(p);
       var price = p.priceFrom === p.priceTo ? fmt(p.priceFrom) : fmt(p.priceFrom) + '&ndash;' + fmt(p.priceTo);
       return '<article class="card" data-p="' + esc(p.id) + '">' +
-        '<div class="card__img">' + (p.image ? '<img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy">' : '<img class="is-mark" src="' + MARK + '" alt="' + esc(p.name) + '">') +
+        '<div class="card__img">' + (p.image ? '<img data-main src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy">' : '<img class="is-mark" src="' + MARK + '" alt="' + esc(p.name) + '">') +
+          (p.image && viewsOf(p.image).length > 1 ? '<div class="card__views">' + viewsOf(p.image).map(function (u, i) { return '<button type="button" class="' + (i === 0 ? 'is-on' : '') + '" data-view="' + esc(u) + '" aria-label="' + (i === 0 ? 'Front' : 'Back') + ' view"><img src="' + esc(u) + '" alt="" loading="lazy"></button>'; }).join('') + '</div>' : '') +
           (p.soldOut ? '<span class="card__badge">Sold out</span>' : '') + '</div>' +
         '<div class="card__body">' +
           '<div><div class="card__cat">' + esc(p.category === 'Other' ? 'Gear' : p.category) + '</div><h2 class="card__name">' + esc(p.name) + '</h2></div>' +
@@ -403,7 +430,10 @@
     }
     card.addEventListener('click', function (e) {
       var t = e.target.closest('button'); if (!t || t.disabled) return;
-      if (t.hasAttribute('data-color')) {
+      if (t.hasAttribute('data-view')) {
+        card.querySelector('[data-main]').src = t.getAttribute('data-view');
+        Array.prototype.forEach.call(card.querySelectorAll('[data-view]'), function (b) { b.classList.toggle('is-on', b === t); });
+      } else if (t.hasAttribute('data-color')) {
         state.color = t.getAttribute('data-color');
         Array.prototype.forEach.call(card.querySelectorAll('[data-color]'), function (b) { b.classList.toggle('is-on', b === t); });
         paintSizes();
