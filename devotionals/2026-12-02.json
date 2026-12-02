@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-02",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 335,
+  "theme": null,
+  "content_markdown": "# The Grace of Enough\n\n## Scripture\n\n“Keep your life free from love of money, and be content with what you have, for he has said, ‘I will never leave you nor forsake you.’” — Hebrews 13:5\n\n## Reflection\n\nThe pull toward more rarely announces itself as greed. It arrives dressed as responsibility—providing for family, securing the future, keeping pace with peers. Yet somewhere beneath the long hours and the mental ledger of what we still lack, a quiet question lingers: *Is what I have enough?* The writer of Hebrews answers not with a budget strategy but with a promise. Contentment, he says, grows from presence, not possessions. The reason we can hold our lives loosely is that God has sworn never to walk away from us.\n\nThis is not a call to passivity or neglect. Scripture elsewhere commends diligent work and wise provision. But the gospel reorders the heart beneath the work. When our security rests in the One who will never forsake us, money becomes a tool rather than a master. We can labor hard without being driven, save wisely without hoarding, and enjoy what God gives without clutching it.\n\nPractically, this means naming the fear that fuels our striving. Is it the fear of scarcity, of falling behind, of being seen as less? Bring that fear into the light of Hebrews 13:5 and let the promise answer it. Consider one concrete act of trust this week—a generous gift, a boundary on work hours, a prayer of thanks for what you already hold. Contentment is not the absence of ambition; it is ambition anchored in a Father who stays.\n\n## Prayer\n\nFather, we confess that our hearts drift toward worry and want. Teach us to rest in your promise never to leave us. Free us from the grip of comparison and fear, and make us generous, grateful men who trust your provision day by day. Amen.\n\n## One-Line Application\n\nName one fear driving your striving, then hand it to the God who stays.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
