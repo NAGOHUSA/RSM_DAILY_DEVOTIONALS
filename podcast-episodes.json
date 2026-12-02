@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T20:33:08.088Z",
+  "generated_at": "2026-12-02T07:42:40.357Z",
   "source_rss": "https://api.substack.com/feed/podcast/9723392.rss",
   "channel": {
     "title": "ROCK SOLID MAN Podcast",
@@ -14,6 +14,16 @@
   },
   "episode_count": 10,
   "episodes": [
+    {
+      "title": "“Who Is This That Calls Me Lord” (Part 2 of 2 with Dusty Foskey)",
+      "link": "https://rocksolidman.substack.com/p/who-is-this-that-calls-me-lord-part-09a",
+      "guid": "substack:post:226492513",
+      "pub_date": "2026-11-25T12:25:27.000Z",
+      "summary": "This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit rocksolidman.substack.com",
+      "audio_url": "https://api.substack.com/feed/podcast/226492513/52802dbf23384e54735bc358f1db5064.mp3",
+      "duration": "",
+      "image": null
+    },
     {
       "title": "“Who Is This That Calls Me Lord” (Part 1 of 2 with Dusty Foskey)",
       "link": "https://rocksolidman.substack.com/p/who-is-this-that-calls-me-lord-part",
@@ -101,16 +111,6 @@
       "pub_date": "2026-09-15T01:32:08.000Z",
       "summary": "This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit rocksolidman.substack.com",
       "audio_url": "https://api.substack.com/feed/podcast/215753097/8e75e876b4609422436c39aeafeff0a1.mp3",
-      "duration": "",
-      "image": null
-    },
-    {
-      "title": "Rock Solid 6-When did being a good man become the same as being a nice man?",
-      "link": "https://rocksolidman.substack.com/p/rock-solid-9",
-      "guid": "substack:post:215699556",
-      "pub_date": "2026-09-14T17:48:14.000Z",
-      "summary": "This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit rocksolidman.substack.com",
-      "audio_url": "https://api.substack.com/feed/podcast/215699556/886daa899209083168723265c28dc89e.mp3",
       "duration": "",
       "image": null
     }
