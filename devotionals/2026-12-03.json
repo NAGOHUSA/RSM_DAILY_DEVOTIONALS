@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-03",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 328,
+  "theme": null,
+  "content_markdown": "# The Discipline of a Thankful Heart\n\n## Scripture\n\n“Give thanks in all circumstances; for this is God’s will for you in Christ Jesus.” — 1 Thessalonians 5:18\n\n## Reflection\n\nPaul wrote these words to a young church under pressure, not to men on easy streets. Thanksgiving here is not denial or forced cheer; it is a discipline of the will that names God’s goodness even when circumstances refuse to cooperate. Notice the wording: *in* all circumstances, not *for* all circumstances. We are not asked to call pain good, but to trust that God is present and working within it.\n\nMen are trained to solve, fix, and move on. Gratitude slows us down long enough to see what God has already given. Left unexercised, the heart drifts toward grievance. It keeps a ledger of what is missing and rehearses it at night. Thanksgiving interrupts that ledger. It is not naïve; it is obedient.\n\nPractically, this looks like naming three specific gifts before bed, thanking a person out loud, or pausing before a meal to acknowledge the Giver rather than merely the gift. It means thanking God for what He is—faithful, near, sufficient—when the circumstances themselves feel thin. Gratitude does not manufacture good feelings; it reorients attention away from what we lack toward what we have received.\n\nThis is God’s will for you in Christ Jesus. Not a vague suggestion, but a settled direction for the heart. A thankful man is not a man without sorrow; he is a man whose sorrow is held inside a larger trust. Today, before you ask God for more, thank Him for what He has already placed in your hands.\n\n## Prayer\n\nFather, we confess our hearts drift toward complaint. Teach us to give thanks in every circumstance, not for every circumstance, but because You are near and faithful. Form in us a grateful spirit today. In Jesus’ name, amen.\n\n## One-Line Application\n\nName three specific gifts from God before you sleep tonight.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
