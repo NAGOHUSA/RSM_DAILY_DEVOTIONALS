@@ -2,13 +2,13 @@
    ROCK SOLID MAN — shared site behavior
    - Mobile menu toggle + header shadow on scroll
    - "Give" modal: any element with [data-give] opens it.
-     Without JavaScript the same links go straight to CheddarUp.
+     Without JavaScript the same links go straight to PayPal.
    ===================================================================== */
 (function () {
   'use strict';
 
-  var GIVE_URL = 'https://my.cheddarup.com/c/help-men-find-faith-brotherhood-and-purpose/items';
   var PAYPAL_URL = 'https://www.paypal.com/donate/?hosted_button_id=T8NLD6Y9Z7AYG';
+  var GIVE_URL = PAYPAL_URL;
   var VENMO_URL = 'https://www.paypal.com/qrcodes/venmocs/35583249-8548-40b0-a609-de92029468d0?created=1729007121';
 
   // Site root, worked out from this script's own URL (assets/site.js),
@@ -89,10 +89,9 @@
           '<li>The Rock Solid Man podcast and daily devotionals</li>' +
           '<li>Reaching men who haven’t found their brotherhood yet</li>' +
         '</ul>' +
-        '<a class="rsm-give-btn rsm-give-btn--lg" href="' + GIVE_URL + '" target="_blank" rel="noopener">' + HEART + 'Give on CheddarUp</a>' +
-        '<p class="rsm-modal__secure">' + LOCK + 'Opens CheddarUp’s secure checkout in a new tab</p>' +
+        '<a class="rsm-give-btn rsm-give-btn--lg" href="' + GIVE_URL + '" target="_blank" rel="noopener">' + HEART + 'Give with PayPal</a>' +
+        '<p class="rsm-modal__secure">' + LOCK + 'Opens PayPal’s secure giving page in a new tab</p>' +
         '<div class="rsm-modal__alt"><span>Other ways to give:</span>' +
-          '<a href="' + PAYPAL_URL + '" target="_blank" rel="noopener">PayPal</a>' +
           '<a href="' + VENMO_URL + '" target="_blank" rel="noopener">Venmo</a>' +
         '</div>' +
         '<p class="rsm-modal__fine">Rock Solid Man Inc · EIN 99-1099432 · <a href="' + ROOT + 'transparency.html">Transparency</a></p>' +
