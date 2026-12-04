@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-04",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 327,
+  "theme": null,
+  "content_markdown": "# The Steady Hands of a Father\n\n## Scripture\n\n“Fathers, do not provoke your children, lest they become discouraged.” — Colossians 3:21\n\n## Reflection\n\nPaul writes this single sentence to fathers in a letter about putting on the new self. It is brief, but it carries weight. A father’s steady presence shapes a child’s view of God. A father’s harshness does the same.\n\nDiscouragement in a child rarely arrives through one dramatic moment. It accumulates. It comes through words spoken in frustration, promises left unkept, attention given to work instead of to a son or daughter who is waiting at the door. Paul names the danger plainly: fathers can provoke, and provoked children lose heart.\n\nThis is not a call to passive permissiveness. Scripture also commands fathers to bring children up in the discipline and instruction of the Lord (Ephesians 6:4). But discipline without gentleness curdles into provocation. Correction without relationship produces discouragement. The father who corrects but never listens, who demands but never explains, who rules but never repents—that father can crush the spirit he was meant to guard.\n\nThe remedy is not complicated, though it is costly. Speak to your children the way you want them to speak to you. Keep your word. Ask forgiveness when you have been harsh. Be present at dinner, at bedtime, at the small moments that seem insignificant but are not. A father’s steadiness is a picture of the Father’s faithfulness—and children learn to trust God by watching the men who raise them.\n\nIf you have provoked your children, the gospel offers more than guilt. It offers repentance, and repentance opens doors that pride has closed.\n\n## Prayer\n\nFather, make us steady and gentle in our homes. Guard our words, keep our promises, and teach us to correct without crushing. Let our children see in us a reflection of Your faithful love. Amen.\n\n## One-Line Application\n\nSpeak gently and keep your word—your children are watching how you reflect the Father.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
