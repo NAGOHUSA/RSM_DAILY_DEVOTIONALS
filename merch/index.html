@@ -149,7 +149,7 @@
       </ul>
     </nav>
     <div class="rsm-header__actions">
-      <a class="rsm-give-btn" href="https://my.cheddarup.com/c/help-men-find-faith-brotherhood-and-purpose/items" target="_blank" rel="noopener" data-give><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.6 2.3 4.5 6.2 4.5c2.2 0 3.6 1.2 4.4 2.4h2.8c.8-1.2 2.2-2.4 4.4-2.4 3.9 0 5.8 4.1 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg>Give</a>
+      <a class="rsm-give-btn" href="https://www.paypal.com/donate/?hosted_button_id=T8NLD6Y9Z7AYG" target="_blank" rel="noopener" data-give><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.6 2.3 4.5 6.2 4.5c2.2 0 3.6 1.2 4.4 2.4h2.8c.8-1.2 2.2-2.4 4.4-2.4 3.9 0 5.8 4.1 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg>Give</a>
       <button type="button" class="rsm-menu-btn" aria-controls="rsm-nav" aria-expanded="false" aria-label="Open menu"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -199,11 +199,6 @@
         <label class="co__opt" id="pickup-opt"><input type="radio" name="fulfillment" value="Pickup at gathering"> <span>Pick it up at a gathering <small>(no shipping)</small></span></label>
       </fieldset>
 
-      <fieldset class="co__group" id="pay-group" hidden>
-        <legend>How do you want to pay?</legend>
-        <label class="co__opt" id="paycard-opt"><input type="radio" name="pay" value="card" checked> <span>Pay now by card</span></label>
-        <label class="co__opt"><input type="radio" name="pay" value="pickup"> <span>Pay when I pick it up</span></label>
-      </fieldset>
       <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
 
       <fieldset class="co__group">
@@ -236,8 +231,8 @@
 
       <dl class="co__totals" id="totals"></dl>
       <p class="co__err" id="co-err" role="alert" hidden></p>
-      <button type="submit" class="rsm-btn rsm-btn--green co__pay" id="pay-btn">Continue to secure payment</button>
-      <p class="co__fine" id="co-fine">You&rsquo;ll pay by card on a secure Stripe page, then come right back here.</p>
+      <button type="submit" class="rsm-btn rsm-btn--green co__pay" id="pay-btn">Continue to PayPal</button>
+      <p class="co__fine" id="co-fine">You&rsquo;ll finish on PayPal&rsquo;s secure page. Your order total is filled in for you &mdash; pay with your PayPal account or a card.</p>
     </form>
   </div>
 </aside>
@@ -250,7 +245,7 @@
         <span><b>Rock</b> Solid Man</span>
       </a>
       <p>Helping men build unshakable strength — physically, mentally, and spiritually. Anchored in Christ. Rooted in community.</p>
-      <a class="rsm-give-btn" href="https://my.cheddarup.com/c/help-men-find-faith-brotherhood-and-purpose/items" target="_blank" rel="noopener" data-give><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.6 2.3 4.5 6.2 4.5c2.2 0 3.6 1.2 4.4 2.4h2.8c.8-1.2 2.2-2.4 4.4-2.4 3.9 0 5.8 4.1 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg>Give to the mission</a>
+      <a class="rsm-give-btn" href="https://www.paypal.com/donate/?hosted_button_id=T8NLD6Y9Z7AYG" target="_blank" rel="noopener" data-give><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.6 2.3 4.5 6.2 4.5c2.2 0 3.6 1.2 4.4 2.4h2.8c.8-1.2 2.2-2.4 4.4-2.4 3.9 0 5.8 4.1 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg>Give to the mission</a>
       <div class="rsm-footer__alt"><a href="https://www.paypal.com/donate/?hosted_button_id=T8NLD6Y9Z7AYG" target="_blank" rel="noopener">PayPal</a><a href="https://www.paypal.com/qrcodes/venmocs/35583249-8548-40b0-a609-de92029468d0?created=1729007121" target="_blank" rel="noopener">Venmo</a></div>
     </div>
     <div>
@@ -307,6 +302,12 @@
   var TENANT = 'rsm';
   var CART_KEY = 'rsm-merch-cart-v1';
   var MARK = '../assets/rsm-mark.svg';
+  // Checkout for every item: the ministry's PayPal donate link, with the amount set to the order total.
+  var PAYPAL_URL = 'https://www.paypal.com/donate/?hosted_button_id=T8NLD6Y9Z7AYG';
+  function paypalLink(orderId, total) {
+    return PAYPAL_URL + '&amount=' + (Math.round(Number(total || 0) * 100) / 100).toFixed(2) + '&currency_code=USD' +
+      '&item_name=' + encodeURIComponent('RSM Supply order ' + orderId) + '&item_number=' + encodeURIComponent(orderId);
+  }
 
   var $ = function (id) { return document.getElementById(id); };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
@@ -335,15 +336,14 @@
         shippingFlat: Number((d.shipping || {}).flat) || 0, freeShippingOver: Number((d.shipping || {}).freeOver) || 0, taxRatePct: Number(d.taxRatePct) || 0,
         pickupEnabled: !!d.pickup, cardCheckout: !!online.cardCheckout, payAtPickup: !!online.payAtPickup,
       };
-      // Ship needs a card; pickup can be paid in person. Checkout is possible if either path is open.
-      store.checkoutReady = store.cardCheckout || (store.pickupEnabled && store.payAtPickup);
+      // Every order is paid through PayPal, so checkout is open whenever the catalog loads.
+      store.checkoutReady = true;
       products = (d.products || []).map(normalizeProduct); byVariant = {};
       products.forEach(function (p) { p.variants.forEach(function (v) { byVariant[v.id] = { p: p, v: v }; }); });
       cart = cart.filter(function (l) { return byVariant[l.v]; });
       save();
       renderGrid();
       renderCart();
-      if (!store.checkoutReady) notice('Online checkout is almost ready. Browse the gear now, and check back soon to order &mdash; or grab yours at the merch table at our next <a href="../events.html">gathering</a>.');
     }, function (err) {
       $('grid').innerHTML = '';
       notice(err.api
@@ -468,11 +468,7 @@
   }
   function count() { return cart.reduce(function (a, l) { return a + l.q; }, 0); }
   function fulfillment() { var r = document.querySelector('input[name="fulfillment"]:checked'); return r ? r.value : 'Ship'; }
-  function payment() {
-    if (fulfillment() === 'Ship') return 'card';
-    if (!store || !store.cardCheckout) return 'pickup';
-    var r = document.querySelector('input[name="pay"]:checked'); return r ? r.value : 'card';
-  }
+  function payment() { return 'paypal'; }
 
   function totals() {
     var sub = cart.reduce(function (a, l) { var i = byVariant[l.v]; return a + (i ? i.v.price * l.q : 0); }, 0);
@@ -496,13 +492,11 @@
     }).join('') : '<li class="rsm-empty">Your cart is empty.</li>';
     $('checkout').hidden = !cart.length;
     var pickupOk = !!(store && store.pickupEnabled);
-    var shipOk = !store || store.cardCheckout;           // shipped orders are always paid by card
+    var shipOk = true;                                  // shipped and picked-up orders are both paid through PayPal
     $('pickup-opt').hidden = !pickupOk;
     $('ship-opt').hidden = !shipOk;
     if (!pickupOk) document.querySelector('input[value="Ship"]').checked = true;
     else if (!shipOk) document.querySelector('input[value="Pickup at gathering"]').checked = true;
-    // Pay choice only matters for pickup when both card and pay-at-pickup are open.
-    $('pay-group').hidden = !(store && fulfillment() !== 'Ship' && store.cardCheckout && store.payAtPickup);
     $('ship-fields').hidden = fulfillment() !== 'Ship';
     var t = totals();
     var freeNote = store && fulfillment() === 'Ship' && store.freeShippingOver > 0 && t.ship > 0 ? ' <small>(free over ' + fmt(store.freeShippingOver) + ')</small>' : '';
@@ -513,8 +507,7 @@
       '<dt class="is-total">Total</dt><dd class="is-total">' + fmt2(t.total) + '</dd>';
     var pay = $('pay-btn');
     pay.disabled = !(store && store.checkoutReady);
-    pay.textContent = store && !store.checkoutReady ? 'Online checkout coming soon' : payment() === 'card' ? 'Continue to secure payment' : 'Place order \u2014 pay at pickup';
-    $('co-fine').innerHTML = payment() === 'card' ? 'You&rsquo;ll pay by card on a secure Stripe page, then come right back here.' : 'Pay at the merch table when you pick it up (cash, card or Venmo). We&rsquo;ll hold your items.';
+    pay.textContent = 'Continue to PayPal \u2014 ' + fmt2(t.total);
     Array.prototype.forEach.call(document.querySelectorAll('.card'), function (c) { if (c._paint) c._paint(); });
   }
 
@@ -538,7 +531,6 @@
     if (t.hasAttribute('data-lq')) { var id = t.getAttribute('data-lq'); setQty(id, qtyInCart(id) + Number(t.getAttribute('data-d'))); }
   });
   $('fulfill-group').addEventListener('change', renderCart);
-  $('pay-group').addEventListener('change', renderCart);
   $('gifts').addEventListener('click', function (e) {
     var t = e.target.closest('[data-gift]'); if (!t) return;
     gift = Number(t.getAttribute('data-gift'));
@@ -557,7 +549,7 @@
     var need = ['name', 'email'].concat(ship ? ['address1', 'city', 'state', 'zip'] : []);
     var missing = need.filter(function (n) { var bad = !val(n); f.elements[n].classList.toggle('is-bad', bad); return bad; });
     if (missing.length) { err('Please fill in the highlighted fields.'); f.elements[missing[0]].focus(); return; }
-    var pay = $('pay-btn'), how = payment(); pay.disabled = true; pay.textContent = how === 'card' ? 'Starting secure checkout…' : 'Placing your order…';
+    var pay = $('pay-btn'), how = payment(); pay.disabled = true; pay.textContent = 'Placing your order…';
     var summary = cart.map(function (l) { var i = byVariant[l.v]; return i ? { name: i.p.name, opt: [i.v.size, i.v.color, i.v.style].filter(Boolean).join(' · '), qty: l.q } : null; }).filter(Boolean);
     api('/order', {
       t: TENANT, pay: how, fulfillment: fulfillment(), gift: gift, website: val('website'), returnUrl: location.origin + location.pathname,
@@ -566,11 +558,13 @@
       ship: ship ? { address1: val('address1'), address2: val('address2'), city: val('city'), state: val('state').toUpperCase(), zip: val('zip') } : {},
     }).then(function (d) {
       try { sessionStorage.setItem('rsm-merch-last', JSON.stringify({ orderId: d.orderId, items: summary, total: d.total, firstName: val('name').split(/\s+/)[0], fulfillment: fulfillment() })); } catch (x) { /* ignore */ }
-      if (d.checkoutUrl) { location.href = d.checkoutUrl; return; }
-      // Pay at pickup: the order is placed and the stock is held.
+      // The order is placed in RunSheets and the stock is held; now send the buyer to PayPal for the exact total.
+      var total = Number(d.total) || totals().total;
+      var url = paypalLink(d.orderId, total);
       cart = []; save(); gift = 0; openCart(false); renderCart();
-      showThanks({ orderId: d.orderId, paid: false, payAtPickup: true, total: d.total, items: summary, firstName: val('name').split(/\s+/)[0], fulfillment: fulfillment() });
+      showThanks({ orderId: d.orderId, paypal: url, total: total, items: summary, firstName: val('name').split(/\s+/)[0], fulfillment: fulfillment() });
       pay.disabled = false;
+      setTimeout(function () { location.href = url; }, 1200);
     }, function (x) {
       err(x.api ? x.message : 'We couldn’t reach the store. Please check your connection and try again.');
       pay.disabled = false; renderCart();
@@ -578,13 +572,18 @@
     });
   });
 
-  /* ------------------------------------------------------------ return from Stripe */
+  /* ------------------------------------------------------------ return from checkout */
   function showThanks(o) {
     var items = (o.items || []).map(function (i) { return '<li>' + i.qty + ' &times; ' + esc(i.name) + (i.opt ? ' <span class="meta">(' + esc(i.opt) + ')</span>' : '') + '</li>'; }).join('');
     var hi = 'Thank you' + (o.firstName ? ', ' + esc(o.firstName) : '') + '. ';
     var meta = '<p class="meta">Order ' + esc(o.orderId) + (o.total ? ' &middot; ' + fmt2(o.total) : '') + '</p>';
     var html;
-    if (o.payAtPickup) {
+    if (o.paypal) {
+      var where = o.fulfillment === 'Ship' ? 'Once your payment comes through, we&rsquo;ll pack it up and ship it to you.' : 'Once your payment comes through, it&rsquo;ll be waiting at the merch table at our next <a href="../events.html">gathering</a> &mdash; just give your name.';
+      html = '<h2>' + hi + '<em>One last step.</em></h2><p>Taking you to PayPal to pay ' + fmt2(o.total) + '. ' + where + '</p><ul>' + items + '</ul>' +
+        '<p><a class="rsm-btn rsm-btn--green" href="' + esc(o.paypal) + '">Pay ' + fmt2(o.total) + ' with PayPal</a></p>' +
+        '<p class="meta">If PayPal asks for an amount, enter ' + fmt2(o.total) + '.</p>' + meta;
+    } else if (o.payAtPickup) {
       html = '<h2>' + hi + '<em>Order placed.</em></h2><p>We&rsquo;re holding your items. Pick them up and pay at the merch table at our next <a href="../events.html">gathering</a> &mdash; just give your name.</p><ul>' + items + '</ul>' + meta;
     } else if (o.paid) {
       var how = o.fulfillment === 'Ship' ? 'We&rsquo;ll pack it up and ship it to you soon.' : 'We&rsquo;ll have it ready for you at the merch table at our next gathering &mdash; just give your name.';
@@ -595,7 +594,7 @@
     $('thanks').innerHTML = html;
     $('thanks').hidden = false;
     $('thanks').scrollIntoView({ block: 'start' });
-    return o.paid || o.payAtPickup;
+    return o.paid || o.payAtPickup || !!o.paypal;
   }
 
   function handleReturn() {
