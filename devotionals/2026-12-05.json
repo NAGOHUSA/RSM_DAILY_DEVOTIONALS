@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-05",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 357,
+  "theme": null,
+  "content_markdown": "# The Cure for a Divided Heart\n\n## Scripture\n\n“Teach me your way, O LORD, that I may walk in your truth; unite my heart to fear your name.” — Psalm 86:11\n\n## Reflection\n\nDavid’s prayer in Psalm 86:11 is startlingly honest. He doesn’t ask for a bigger assignment or a clearer roadmap; he asks God to *unite* his heart. He knows the human heart naturally splinters—one part chasing approval at work, another clinging to a private habit, another rehearsing old resentments. A divided heart is exhausting because it tries to serve two masters and satisfies neither.\n\nMen feel this division acutely. We can lead a meeting with conviction and then cave to temptation in the car. We can sing on Sunday and seethe on Monday. The split isn’t usually dramatic; it’s a slow drift, a compartment here, a compromise there, until we no longer recognize our own motives. David names the remedy: not willpower, but a request. *Teach me your way… that I may walk in your truth.* Truth isn’t merely believed; it is walked. The psalmist links a united heart to the fear of God—a single, reverent allegiance that reorders every lesser loyalty.\n\nPractically, this means bringing the hidden rooms into the light. Name the split to God in specific terms: the shortcut you’re tempted to take, the conversation you keep replaying, the comfort you reach for before you reach for Him. Ask Him to teach you His way in *that* area, not just in theory. A united heart is built the way a wall is built—one honest stone at a time, set straight by the plumb line of Scripture. It grows as we refuse the small double-minded compromises and choose, again and again, to walk in the truth we already know. Wholeness is not a feeling we manufacture; it is a gift we receive as we keep asking.\n\n## Prayer\n\nLord, our hearts so easily split between You and lesser things. Teach us Your way, unite our wandering affections, and let a single holy fear order all we do. Amen.\n\n## One-Line Application\n\nAsk God daily to unite your divided heart around one loyalty.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
