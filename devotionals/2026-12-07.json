@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-07",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 321,
+  "theme": null,
+  "content_markdown": "# The Integrity of Small Things\n\n## Scripture\n\n“Whoever can be trusted with very little can also be trusted with much, and whoever is dishonest with very little will also be dishonest with much.” — Luke 16:10\n\n## Reflection\n\nWe tend to measure a man by his public moments—the deal he closes, the crisis he handles, the platform he stands on. But Jesus measures us by the small, unseen things: the receipt we don’t report, the promise we let slide because no one is checking, the shortcut we take when the deadline presses and the shortcut stays hidden. Luke 16:10 cuts against our instinct to separate “big” integrity from “small” integrity. There is no such division. The man who is faithful in little is the same man in the large; the man who bends in secret will bend when the stakes rise.\n\nThis is not a call to earn God’s favor—grace is not wages. It is a call to let grace shape the ordinary. Faithfulness in small things is discipleship in work clothes. The unreturned text, the inflated expense, the half-truth told to avoid a hard conversation—these are the training ground where character is either built or quietly eroded. God is not impressed by the size of our assignments; He is honored by the honesty of our handling of them.\n\nAsk yourself: Where am I tempted to be careless because no one sees? That is precisely where the Lord is forming you. Small obediences today prepare you for weightier trust tomorrow—and more importantly, they make you the kind of man whose yes can be relied upon. Start with the next small thing.\n\n## Prayer\n\nFather, we confess our tendency to be faithful only where we are seen. Form in us honesty in the hidden and the small, that our whole lives might reflect Your grace. Amen.\n\n## One-Line Application\n\nBe faithful in the unseen small thing today; God builds character there.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
