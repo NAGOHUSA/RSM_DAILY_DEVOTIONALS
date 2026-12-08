@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-08",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 344,
+  "theme": null,
+  "content_markdown": "# The Discipline of a Listening Ear\n\n## Scripture\n\n“Everyone should be quick to listen, slow to speak and slow to become angry.” — James 1:19\n\n## Reflection\n\nMost men are trained to fix, solve, and lead. When someone brings us a problem, our minds race toward solutions before they finish the sentence. We interrupt, finish their thoughts, and offer advice they never asked for. We call it efficiency. God calls it folly. “To answer before listening—that is folly and shame” (Proverbs 18:13).\n\nListening is a discipline, not a personality trait. It requires dying to the impulse to be the expert in the room. When your wife describes her day, when your child struggles to explain a fear, when a coworker vents frustration—the first act of love is often silence. Not passive silence, but attentive silence: eyes up, phone down, heart engaged.\n\nConsider how God listens. “Before they call I will answer; while they are still speaking I will hear” (Isaiah 65:24). He does not rush us. He does not grow impatient with our halting prayers. He inclines His ear toward us (Psalm 116:2). If the Almighty bends low to hear, how much more should we?\n\nListening also defuses anger. James links the two: slow to speak, slow to become angry. Most conflicts escalate because someone felt unheard. A man who listens well guards his home from needless fires. He gains understanding before he offers correction. He earns the right to be heard because he first heard.\n\nToday, resist the urge to fill every silence. Ask a follow-up question. Repeat back what you heard. Let your presence say what your words cannot: *You matter to me, and I am not in a hurry.*\n\n## Prayer\n\nFather, we confess we are quick to speak and slow to listen. Train our ears to attend to others as You attend to us. Give us patience to hear before we answer, and humility to value understanding over being right. In Jesus’ name, amen.\n\n## One-Line Application\n\nPut down your phone and your rebuttal—listen fully before you respond today.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
