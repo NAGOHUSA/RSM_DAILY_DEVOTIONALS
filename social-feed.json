@@ -1,6 +1,6 @@
 {
   "_howto": "The homepage feed mixes upcoming events, the Daily Word, videos, the podcast and these posts. Add your own posts (Facebook, Instagram, announcements) to \"posts\" — newest date shows first. platform can be: facebook, instagram, youtube, substack, site. url and image are optional. The \"auto\" list is filled every day by generate-social-feed.js (YouTube uploads + Substack posts) — don't edit it by hand.",
-  "generated_at": "2026-12-08T00:23:02.630Z",
+  "generated_at": "2026-12-08T22:15:10.059Z",
   "posts": [
     {
       "platform": "site",
@@ -33,20 +33,20 @@
   "auto": [
     {
       "platform": "youtube",
+      "date": "2026-12-08T00:31:37+00:00",
+      "title": "From Baseball Standout to Small Town Pastor: A Life That Didn’t Go As Planned",
+      "text": "This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit rocksolidman.substack.com (https://rocksolidman.substack.com?utm_medium=podcast&utm_campaign=CTA_…",
+      "url": "https://www.youtube.com/watch?v=7YEKQ3ngusU",
+      "image": "https://i4.ytimg.com/vi/7YEKQ3ngusU/hqdefault.jpg",
+      "kind": "video"
+    },
+    {
+      "platform": "youtube",
       "date": "2026-11-25T12:48:19+00:00",
       "title": "“Who Is This That Calls Me Lord” (Part 2 of 2 with Dusty Foskey)",
       "text": "This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit rocksolidman.substack.com (https://rocksolidman.substack.com?utm_medium=podcast&utm_campaign=CTA_…",
       "url": "https://www.youtube.com/watch?v=Y1g_wV2ZRdg",
       "image": "https://i2.ytimg.com/vi/Y1g_wV2ZRdg/hqdefault.jpg",
-      "kind": "video"
-    },
-    {
-      "platform": "youtube",
-      "date": "2026-11-17T19:17:11+00:00",
-      "title": "No One Is Too Far Gone (part 2 of 2)",
-      "text": "This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit rocksolidman.substack.com (https://rocksolidman.substack.com?utm_medium=podcast&utm_campaign=CTA_…",
-      "url": "https://www.youtube.com/watch?v=s2FKYSecBZc",
-      "image": "https://i4.ytimg.com/vi/s2FKYSecBZc/hqdefault.jpg",
       "kind": "video"
     },
     {
