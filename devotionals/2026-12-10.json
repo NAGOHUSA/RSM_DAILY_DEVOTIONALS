@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-10",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 352,
+  "theme": null,
+  "content_markdown": "# The Discipline of a Guarded Gate\n\n## Scripture\n\n“Set a guard, O LORD, over my mouth; keep watch over the door of my lips!” — Psalm 141:3\n\n## Reflection\n\nDavid does not ask God to make him eloquent. He asks for a guard. The imagery is military: a sentry posted at a city gate, deciding what enters and what stays out. A gate left unguarded is not neutral ground—it is an invitation. So it is with the mouth. James calls the tongue a fire, a restless evil, a small rudder steering a great ship (James 3:5–6). The gate matters because the city behind it matters.\n\nMen are often trained to speak with force—to win the room, to settle a matter, to have the last word. But force without a guard becomes a breach in the wall. The sharp reply at the dinner table, the careless word about a brother at work, the promise made too quickly—each one leaves the gate swinging open. David’s prayer assumes that self-control is not finally a matter of willpower but of grace. We do not post ourselves at the gate and grit our teeth; we ask the Lord to stand there.\n\nNotice the order: guard first, then watch. Prayer precedes speech. A man who prays before he speaks is already practicing restraint. This is not weakness or silence for its own sake—it is stewardship. The tongue can heal (Proverbs 12:18), and it can also wound beyond quick repair. A guarded mouth is not a closed mouth; it is a mouth under authority.\n\nPractically, this means a pause before the sharp answer, a question before the assumption, and confession after the failure. Ask God each morning to take His post at the door of your lips. Then, when the moment comes, remember who is standing there.\n\n## Prayer\n\nFather, set Your guard over our mouths today. Keep watch at the door of our lips, that our words would build up and not tear down, and that our speech would honor You. Amen.\n\n## One-Line Application\n\nPray before you speak, and let God stand guard at the gate.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
