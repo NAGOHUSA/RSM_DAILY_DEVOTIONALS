@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-11",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 318,
+  "theme": null,
+  "content_markdown": "# The Cost of a Grudge\n\n## Scripture\n\n“Do not seek revenge or bear a grudge against anyone among your people, but love your neighbor as yourself. I am the Lord.” — Leviticus 19:18\n\n## Reflection\n\nA grudge rarely announces itself. It settles in quietly—a slight at work, a brother’s careless word, a debt never repaid—and we call it “remembering.” But Leviticus names it plainly: bearing a grudge is the soil where revenge grows. God forbids both the seed and the harvest.\n\nNotice the command is anchored in identity: “I am the Lord.” We release the debt not because the offense was small, but because we belong to the One who forgives. A grudge says, in effect, “I will keep the ledger, because God may not.” That is unbelief dressed as justice.\n\nPractically, grudges cost more than we admit. They shrink our sleep, sour our homes, and harden our faces toward the very people we are called to love. The man who keeps score becomes a prisoner of his own arithmetic. Yet the command is not mere willpower—it is love. “Love your neighbor as yourself” means choosing their good over our right to resent them.\n\nHow do we begin? Name the offense honestly before God. Then pray for the person by name—Jesus said this is how children of the Father live (Matthew 5:44). You may not feel warmth at first; obedience often precedes feeling. Forgive as you have been forgiven, and let the ledger close. The Lord who commands it is the Lord who supplies the grace to do it.\n\n## Prayer\n\nFather, we confess the grudges we have nursed in secret. Teach us to release our claims into Your hands, to pray for those who have wronged us, and to love as freely as we have been loved. In Jesus’ name, amen.\n\n## One-Line Application\n\nName the offense, pray for the offender, and close the ledger today.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
