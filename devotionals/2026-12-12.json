@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-12",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 331,
+  "theme": null,
+  "content_markdown": "# The Discipline of a Generous Hand\n\n## Scripture\n\n“Give, and it will be given to you. A good measure, pressed down, shaken together and running over, will be poured into your lap. For with the measure you use, it will be measured to you.” — Luke 6:38\n\n## Reflection\n\nGenerosity is one of the quietest tests of a man’s heart. It rarely announces itself. It shows up in the ordinary moments—the extra hour given to a coworker, the money released without fanfare, the credit handed to someone else. Jesus ties our giving to our receiving, not as a transaction to manipulate God, but as a mirror of the heart. The measure we use reveals what we truly believe about our Father.\n\nFear tells a man to grip tightly. It whispers that resources are scarce, that reputation must be protected, that time is too short to waste on others. But the gospel tells a different story: we serve a God who did not withhold His own Son. If the Father has already given us His greatest treasure, why would He hoard the lesser ones? Generosity is not reckless; it is rooted in the character of the Giver.\n\nPractically, this means we plan to give rather than wait to feel generous. A man who decides in advance what he will release—financially, relationally, with his time—is not ruled by impulse or guilt. He is practicing trust. And Jesus promises that such a life is never impoverished. The measure we use comes back to us, pressed down and running over. Not always in kind, but always in the goodness of the One who sees.\n\n## Prayer\n\nFather, we confess our clenched hands and fearful hearts. Teach us to give as You have given to us—freely, generously, and without regret. Open our eyes to the needs around us and make us willing vessels of Your kindness. In Jesus’ name, amen.\n\n## One-Line Application\n\nDecide today what you will give, and trust God with the measure.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
