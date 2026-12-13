@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-13",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 337,
+  "theme": null,
+  "content_markdown": "# The Strength of a Quiet Spirit\n\n## Scripture\n\n“But we were gentle among you, like a nursing mother taking care of her own children.” — 1 Thessalonians 2:7\n\n## Reflection\n\nPaul is a man who has been run out of towns, beaten, and shipwrecked. Yet when he describes his ministry among the Thessalonians, he does not reach for the language of conquest. He reaches for a nursing mother. That is a picture of gentleness that costs something.\n\nMen are often trained to measure strength by volume—by how much space we take up, how quickly we answer, how firmly we hold the line. But Paul shows another kind of strength: the strength to be tender when you have every right to be forceful. He had authority as an apostle. He chose to be gentle instead.\n\nThis is not softness born of weakness. A nursing mother is not passive; she is pouring herself out. Gentleness, biblically understood, is strength under control, aimed at the good of another. It is the father who lowers his voice when he could win the argument. It is the man who absorbs an insult without needing to return it. It is the leader who corrects without crushing.\n\nAsk yourself where your strength has been loud lately. In your home? In a conversation at work? Gentleness is not the absence of conviction—it is conviction with a steady hand. Paul says he was “gentle among you.” Among. Close enough to be known, calm enough to be safe.\n\nThe gospel itself is a gentle thing: God did not crush us but came near, like a mother with her children. Men who have received that gentleness can afford to give it.\n\n## Prayer\n\nFather, we thank You for the gentleness You have shown us in Christ. Teach us to hold our strength with a steady, tender hand—in our homes, our work, and our words. Make us safe men, near and calm, for Your glory. Amen.\n\n## One-Line Application\n\nChoose gentleness today where you would normally choose volume.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
