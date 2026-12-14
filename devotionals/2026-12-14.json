@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-14",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 366,
+  "theme": null,
+  "content_markdown": "# The Courage to Wait Well\n\n## Scripture\n\n“Wait for the LORD; be strong, and let your heart take courage; wait for the LORD!” — Psalm 27:14\n\n## Reflection\n\nWaiting is one of the hardest assignments a man will ever receive. We are built to move, fix, decide, and provide. When the answer is delayed—a job, a diagnosis, a prodigal child, a decision that isn’t ours to make—our instinct is to force the door. David wrote this psalm in the middle of threat, not in a season of ease. Notice that he doesn’t say “wait and grow passive.” He says wait *and be strong*. Biblical waiting is not idleness; it is active trust. It is the discipline of keeping your hands open while your heart stays anchored.\n\nHere is the quiet danger: when we grow tired of waiting, we start manufacturing our own solutions. We make a promise we can’t keep, push a relationship forward, or take a shortcut at work to prove ourselves. That is not courage—it is impatience dressed up as initiative. The man who waits well is not the man with no desire; he is the man whose desire is submitted to God’s timing. Courage in waiting looks like showing up faithfully at the same desk, loving the same wife, praying the same prayer, and refusing to resent the delay.\n\nWaiting also exposes what we truly trust. If our peace rises and falls with the speed of an answer, our peace was never in God—it was in control. Psalm 27:14 repeats its command twice, as if to say: you will need to hear this again tomorrow. Strength and courage are not the absence of longing; they are the decision to keep your heart soft and your hands clean while the longing remains unmet. Today, waiting is not wasted time. It is where God shapes the man He intends to use.\n\n## Prayer\n\nFather, we confess our impatience and our reach for control. Teach us to wait with strong, courageous hearts, trusting Your timing over our urgency. Keep our hands clean and our hope fixed on You. Amen.\n\n## One-Line Application\n\nWait actively today: keep doing the next faithful thing without forcing the outcome.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
