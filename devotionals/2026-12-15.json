@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-15",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 365,
+  "theme": null,
+  "content_markdown": "# The Discipline of Staying Put\n\n## Scripture\n\n\"By faith he lived as a foreigner in the promised land, as in a strange country, dwelling in tents with Isaac and Jacob, the heirs with him of the same promise.\" — Hebrews 11:9\n\n## Reflection\n\nHebrews 11:9 quietly honors a man who never owned the land he was promised. Abraham pitched tents for decades, moving with flocks and family, living as a resident alien in territory God had deeded to him on paper but not yet in possession. The text calls this faith—not passive resignation, but settled obedience in an unsettled life.\n\nMen face a similar pull. The next job, the next city, the next opportunity whispers that satisfaction waits just beyond the horizon. Restlessness can masquerade as ambition. But Abraham's example asks a harder question: are you willing to stay where God has placed you long enough for Him to do His work there? Tents are temporary by design; the promise is not. The man who keeps pulling up stakes never builds anything that lasts.\n\nStaying put is a discipline. It means tending the marriage through a dull season, remaining faithful at a job that has lost its shine, showing up for the same small congregation week after week. It means resisting the urge to flee difficulty and instead asking what God is forming in you while you remain. Abraham did not stay because the land was comfortable; he stayed because God had spoken. His eyes were fixed on \"the city which has foundations, whose architect and builder is God\" (Hebrews 11:10). That vision steadies a man's feet in the dust of an unfinished promise.\n\nWhere has God stationed you? Perhaps the ground feels barren. But faithfulness in the tent is the very thing God uses to prepare heirs. Stay. Let the promise ripen where you stand.\n\n## Prayer\n\nFather, keep our feet planted where You have placed us. When restlessness tempts us to run, fix our eyes on the city You are building. Give us patience to tend what You have entrusted to our hands. In Jesus' name, amen.\n\n## One-Line Application\n\nStay faithful where God has placed you; He is building something lasting.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
