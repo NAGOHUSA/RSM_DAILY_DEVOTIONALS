@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-18",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 373,
+  "theme": null,
+  "content_markdown": "# The Discipline of Contentment\n\n## Scripture\n\n\"But godliness with contentment is great gain, for we brought nothing into the world, and we cannot take anything out of the world.\" — 1 Timothy 6:6–7\n\n## Reflection\n\nPaul writes these words to a young pastor in a wealthy, restless city, and he writes them as a man who has learned something in the school of hardship. Contentment, he says, is not a personality trait for easygoing men. It is a discipline learned, and it is learned most often in the seasons when God withholds what we wanted.\n\nMost of us men are trained from boyhood to measure ourselves by what we acquire—the raise, the truck, the square footage, the title on the door. None of these are evil in themselves. But when they become the proof of our worth, we become slaves to a moving target. The man who must always have more is never at rest, and he passes that restlessness to his wife, his children, and his own conscience.\n\nContentment is not pretending that hard things are easy. It is the settled conviction that God is enough, even when the account is thin and the promotion goes to someone else. Paul's logic is simple and devastating: we arrived with nothing and we leave with nothing. Everything in between is a gift on loan, and the Giver is the treasure.\n\nPractically, this looks like naming what you have before you name what you lack. It looks like praying over a paycheck with thanks instead of anxiety. It looks like staying off the comparison feed and staying on your knees. It looks like asking, \"Lord, what are You teaching me in this season of less?\" rather than scheming for the next season of more. Godliness with contentment is gain because it frees a man to be useful rather than driven—generous rather than grasping, present rather than perpetually elsewhere.\n\n## Prayer\n\nFather, we confess that we have chased what cannot satisfy. Teach us the quiet gain of godliness with contentment. Open our hands to receive what You give and to release what You withhold, trusting Your goodness in every season. Amen.\n\n## One-Line Application\n\nName what God has given before you name what you lack.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
