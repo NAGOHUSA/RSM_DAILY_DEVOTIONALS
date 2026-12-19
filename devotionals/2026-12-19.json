@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-19",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 348,
+  "theme": null,
+  "content_markdown": "# The Mercy of a Second Chance\n\n## Scripture\n\n\"Then the word of the LORD came to Jonah a second time: 'Go to the great city of Nineveh and proclaim to it the message I give you.'\" — Jonah 3:1–2\n\n## Reflection\n\nJonah had already run once. He had bought a ticket in the opposite direction, slept through a storm, been thrown overboard, and spent three days in the dark. And still—this is the wonder of it—God spoke to him a second time.\n\nMost of us carry a quiet suspicion that our failures have used up our welcome. We blew it with our temper, our money, our marriage, our kids. We said the thing we cannot unsay. And now we assume God has moved on to more reliable men. But Jonah 3 opens with grace that should stop us cold: God does not replace the man who ran; He re-commissions him. The assignment was not revoked. The city was still waiting. The message was still needed.\n\nNotice what God does not do. He does not first require an explanation, a public apology tour, or a season of penance. He simply speaks again—same call, same city, same word. Repentance matters, and Jonah's prayer from the fish was real. But the heart of the passage is God's stubborn willingness to keep working with the man He has already called.\n\nThat is the mercy men need on the far side of failure: not a lowered standard, but a renewed summons. Your calling is not canceled by your worst week. Today's work is not penance for yesterday; it is obedience to a voice that has spoken again. So get up, wash the salt off, and go where He sends. The second time is often where the real ministry begins.\n\n## Prayer\n\nFather, we thank You that You speak again to men who have run. Forgive our failures, restore our footing, and send us back to the work You have given. Make us faithful in this second chance. Amen.\n\n## One-Line Application\n\nYour failure is not your final assignment—answer the call again today.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
