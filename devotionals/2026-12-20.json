@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-20",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 341,
+  "theme": null,
+  "content_markdown": "# The Weight of Unfinished Work\n\n## Scripture\n\n\"Finish your outdoor work and get your fields ready; after that, build your house.\" — Proverbs 24:27\n\n## Reflection\n\nSolomon gives a man a simple order of operations: tend the fields first, then build the house. It is a picture of disciplined patience—doing the necessary work before chasing the impressive one. Many of us have the opposite habit. We start the house and neglect the field. We launch the project, buy the supplies, announce the plan, and then never finish what actually sustains us. Meanwhile the field sits untended and the foundation stays bare.\n\nUnfinished work is not neutral. It quietly taxes the mind. Every half-built thing you walk past reminds you of a promise you made and didn't keep. A man with a yard full of half-started projects carries a low-grade guilt he can't quite name. The remedy is not more ambition but more finishing. Pick the work that matters most, the field that feeds the household, and see it through before you reach for the next thing.\n\nNotice too the wisdom of the sequence. The field comes first because the house depends on it. In your life, that may mean the steady job before the side venture, the paid-off debt before the bigger vehicle, the reconciled relationship before the new opportunity. Preparation is not delay; it is provision for what you intend to build later.\n\nScripture commends the man who \"finishes his work\" (2 Timothy 4:7) and the builder who counts the cost before he lays a foundation (Luke 14:28). God is not impressed by the number of things you began. He is glorified by the faithful completion of what He gave you to do. Today, choose one unfinished thing. Finish it. Then build.\n\n## Prayer\n\nFather, we confess the clutter of half-finished commitments. Give us patience to tend the fields You have given us and courage to complete what we start. Let our finished work honor You. Amen.\n\n## One-Line Application\n\nFinish one neglected task today before starting anything new.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
