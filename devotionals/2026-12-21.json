@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-21",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 372,
+  "theme": null,
+  "content_markdown": "# The Discipline of the Open Hand\n\n## Scripture\n\n“Give, and it will be given to you. A good measure, pressed down, shaken together and running over, will be poured into your lap. For with the measure you use, it will be measured to you.” — Luke 6:38\n\n## Reflection\n\nMost of us do not struggle to believe that God is generous. We struggle to believe it with our hands. When the paycheck lands, when the opportunity opens, when the compliment comes, something in us closes. We calculate, we compare, we hold back a little—just in case. The closed hand feels like wisdom. It is actually fear wearing a suit.\n\nJesus speaks of a measure poured into the lap—an image of abundance, not scarcity. The man who gives is not the man who has extra; he is the man who trusts the Giver. Generosity is not a financial strategy. It is a declaration that God is the source, not the balance sheet. And notice the order: we give first, and the measure returns. Faith always moves before the proof arrives.\n\nThis is where men are tested quietly. It is easy to be generous in public and tight in private—tight with time, with attention, with the benefit of the doubt, with our wives and children who receive our leftovers rather than our best. A man can write a check and still keep his heart locked. God is not asking for a percentage; He is asking for the hand.\n\nPractically, generosity begins small and specific. Give before you feel ready. Give where no one sees. Give your ear before your opinion. Give the first hour of the day to God rather than the last scraps. And when the old reflex rises—*what if I need this?*—answer it with the promise: the measure you use will be measured back to you. A closed hand cannot receive what an open hand can.\n\n## Prayer\n\nFather, loosen our grip on what You have entrusted to us. Teach us to give first and trust You for the return, in money, time, and attention. Make our hands open like Yours. In Jesus’ name, amen.\n\n## One-Line Application\n\nGive something today before you feel ready, and trust God with the measure.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
