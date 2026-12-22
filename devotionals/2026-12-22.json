@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-22",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 361,
+  "theme": null,
+  "content_markdown": "# The Strength of a Kept Promise\n\n## Scripture\n\n\"Because of the LORD's great love we are not consumed, for his compassions never fail. They are new every morning; great is your faithfulness.\" — Lamentations 3:22–23\n\n## Reflection\n\nMen are often measured by what they can carry, but there is a quieter test that reveals more about a man's soul: whether his word holds when keeping it costs him something. A promise made in ease is cheap; a promise kept in strain is character. Our culture has grown comfortable with flexible commitments—cancelled plans, vague intentions, \"I'll try to make it.\" But the man who does what he said he would do, even when no one is watching and no one would blame him for backing out, is building something durable in himself and in those who depend on him.\n\nScripture roots this in God himself. Jeremiah wrote these words while sitting amid the rubble of a destroyed city, and still he named the faithfulness of God as the reason hope survived. God's promises do not expire when circumstances turn hostile. He does not renegotiate under pressure. Every morning his mercies arrive because his character, not our performance, holds the universe together. That is the standard and the source: we keep our word because we belong to the One who keeps his.\n\nPractically, this means a man should be careful in promising and stubborn in keeping. Say less. Commit deliberately. Then treat your word as a debt you intend to pay, whether it is a promise to your wife about time, to your child about showing up, to a friend about help, or to your employer about the work. When you have failed—and you will—confess it plainly and make it right; a repaired promise teaches your family more about grace than a perfect record ever could.\n\n## Prayer\n\nFather, you have never broken a promise to us. Teach us to be men whose word can be trusted, careful to commit and faithful to follow through. When we fail, give us humility to confess and grace to make it right. Amen.\n\n## One-Line Application\n\nKeep your word today, especially where it costs you.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
