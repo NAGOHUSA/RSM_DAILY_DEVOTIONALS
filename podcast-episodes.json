@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:41:15.385Z",
+  "generated_at": "2026-12-22T17:27:18.551Z",
   "source_rss": "https://api.substack.com/feed/podcast/9723392.rss",
   "channel": {
     "title": "ROCK SOLID MAN Podcast",
@@ -14,6 +14,16 @@
   },
   "episode_count": 10,
   "episodes": [
+    {
+      "title": "From Prison, To Losing a Child, to a New Life in Christ: A Redemption Story (Paul McIntyre Jr) Part 2 of 2",
+      "link": "https://rocksolidman.substack.com/p/from-prison-to-losing-a-child-to-af6",
+      "guid": "substack:post:230374178",
+      "pub_date": "2026-12-22T00:01:16.000Z",
+      "summary": "This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit rocksolidman.substack.com",
+      "audio_url": "https://api.substack.com/feed/podcast/230374178/719fa62499f416508a4cf4f7a01ccee2.mp3",
+      "duration": "",
+      "image": null
+    },
     {
       "title": "From Prison, to Losing a child, to a New Life in Christ: A Redemption Story (Paul McIntyre Jr) Part 1 of 2",
       "link": "https://rocksolidman.substack.com/p/from-prison-to-losing-a-child-to",
@@ -101,16 +111,6 @@
       "pub_date": "2026-10-05T11:28:17.000Z",
       "summary": "This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit rocksolidman.substack.com",
       "audio_url": "https://api.substack.com/feed/podcast/218918208/9a456ce4b491250b505f13075648620b.mp3",
-      "duration": "",
-      "image": null
-    },
-    {
-      "title": "No One Is Too Far Gone (part 1 of 2)",
-      "link": "https://rocksolidman.substack.com/p/no-one-is-too-far-gone-part-1-of",
-      "guid": "substack:post:217930766",
-      "pub_date": "2026-09-29T01:09:08.000Z",
-      "summary": "This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit rocksolidman.substack.com",
-      "audio_url": "https://api.substack.com/feed/podcast/217930766/20ca6db7a8ec553d415685bcfaa22628.mp3",
       "duration": "",
       "image": null
     }
