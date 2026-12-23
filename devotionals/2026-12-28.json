@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-28",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 344,
+  "theme": null,
+  "content_markdown": "# The Strength of a Tender Conscience\n\n## Scripture\n\n\"Let us draw near to God with a sincere heart and with the full assurance that faith brings, having our hearts sprinkled to cleanse us from a guilty conscience and having our bodies washed with pure water.\" — Hebrews 10:22\n\n## Reflection\n\nA man's conscience is a gift that can be trained or silenced. Scripture describes it as a witness inside us—one that either accuses or defends. The danger for men is not that we ignore conscience outright, but that we slowly negotiate with it. We explain away a sharp word, a shortcut at work, a compromise no one sees. Each small concession dulls the alarm, and eventually the voice we once trusted becomes background noise.\n\nHebrews 10:22 does not tell us to clean up our conscience by willpower. It points us to Christ: hearts \"sprinkled to cleanse us from a guilty conscience.\" The remedy is not denial but drawing near to God with a sincere heart. Notice the posture—near, not distant. Guilt makes men hide. The gospel invites us to step forward, confident not in our record but in His finished work.\n\nPractically, this means we stop managing our guilt and start bringing it into the light. When the Spirit convicts, we do not defend; we confess. We make the call, own the fault, restore what was taken. A tender conscience is not weakness—it is strength under repair. It keeps a man honest in private, teachable in marriage, and trustworthy with what others cannot see.\n\nAsk yourself today: where have I grown comfortable with something I once would not have tolerated? That quiet unease is mercy knocking. Answer it while the door is still open.\n\n## Prayer\n\nFather, we thank You that the blood of Christ cleanses even the conscience we have dulled. Give us hearts that stay tender, quick to confess and slow to excuse. Draw us near with sincere faith, and make us men You can trust in secret. Amen.\n\n## One-Line Application\n\nBring today's conviction into the light before it hardens.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}

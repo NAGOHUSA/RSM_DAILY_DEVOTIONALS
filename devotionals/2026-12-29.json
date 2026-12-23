@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-29",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 373,
+  "theme": null,
+  "content_markdown": "# The Discipline of Finishing Well\n\n## Scripture\n\n\"Better is the end of a thing than its beginning, and the patient in spirit is better than the proud in spirit.\" — Ecclesiastes 7:8\n\n## Reflection\n\nSolomon wrote as a man who had seen many beginnings and few finishes. Men are good at starting—new habits in January, new resolve after a failure, new commitments made in a moment of conviction. But beginnings cost little. They require only enthusiasm, and enthusiasm is cheap. The end of a thing is where character is actually tested, because by then the novelty has worn off and no one is watching.\n\nNotice how Solomon pairs finishing with patience. The man who finishes is not the man with the most energy but the man with the longest spirit. He keeps going when the work becomes dull, when the reward is delayed, when the people he serves have forgotten what he started. Pride wants the visible beginning—the announcement, the applause, the clean start. Patience accepts the unglamorous middle and the quiet end.\n\nThis is a call to examine what you have begun and left undone. The half-read book, the neglected friendship, the promise made to your children, the spiritual discipline abandoned in February, the reconciliation started and never completed. Scripture does not despise beginnings, but it warns us that a man's life is finally measured by what he completes, not what he launches.\n\nThe gospel gives us both the motive and the strength for this. Christ did not begin our salvation and abandon it; He endured to the end, finishing the work the Father gave Him (John 19:30). And the God who began a good work in you is faithful to complete it (Philippians 1:6). Because He finishes what He starts, you can learn to finish what you start—not by willpower alone, but by trusting the patience of the One who is patient with you.\n\n## Prayer\n\nFather, we confess that we begin many things and finish few. Give us patient spirits to complete what You have set before us, and teach us to trust Your faithfulness to finish Your work in us. Amen.\n\n## One-Line Application\n\nPick one unfinished commitment today and take the next small step toward completing it.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}

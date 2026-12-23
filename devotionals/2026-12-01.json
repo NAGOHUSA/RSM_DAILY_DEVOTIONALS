@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-01",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 390,
+  "theme": null,
+  "content_markdown": "# The Strength of a Kept Promise\n\n## Scripture\n\n\"God is not a man, that he should lie, or a son of man, that he should change his mind. Has he said, and will he not do it? Or has he spoken, and will he not fulfill it?\" — Numbers 23:19\n\n## Reflection\n\nWe live in an age of easy revision. Plans shift, commitments soften, and words are quietly walked back when they become inconvenient. Yet a man's word is still one of the few currencies he carries that costs nothing to give and everything to lose. Balaam's oracle about God lands with force precisely because it is unlike us: God does not lie, does not change His mind, and does not speak without fulfilling. His faithfulness is the ground beneath every promise we keep.\n\nConsider how often we treat our own commitments as negotiable. The promise made to a wife in a hard season, the word given to a son about showing up, the quiet commitment to a friend who is struggling—these are not contracts to be renegotiated when circumstances turn. They are echoes of God's own character. When a man keeps his word, he is not merely being reliable; he is bearing witness to the faithfulness of the One who never breaks His.\n\nThe practical test is simple and uncomfortable: what have I said that I am tempted to unsay? A kept promise often costs us comfort, convenience, or pride. But the man who honors his word—even when it is costly—builds something rare: trust. And trust is the soil in which every other relationship grows. Our children learn about God's faithfulness by watching whether their father's word holds. Our wives rest in a man who does what he says. Our brothers in Christ are strengthened by a man whose yes means yes. Ask God for the grace to be a keeper of promises, not because it is easy, but because He is faithful and calls us to reflect Him.\n\n## Prayer\n\nFather, You never break Your word. Form in us the same faithfulness—not merely to keep our promises when convenient, but to honor them when it costs. Make us men whose word can be trusted, for Your glory and the good of those we love. Amen.\n\n## One-Line Application\n\nKeep your word today, even when it costs you.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}

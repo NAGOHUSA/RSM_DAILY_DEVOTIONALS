@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-27",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 371,
+  "theme": null,
+  "content_markdown": "# The Discipline of a Grateful Memory\n\n## Scripture\n\n\"Only be careful, and watch yourselves closely so that you do not forget the things your eyes have seen or let them fade from your heart as long as you live. Teach them to your children and to the children after them.\" — Deuteronomy 4:9\n\n## Reflection\n\nMoses stood on the edge of the Jordan and knew what every man eventually learns: the heart leaks. Blessings received in one season evaporate in the heat of the next. Israel would cross into abundance and promptly forget the wilderness where God fed them. So Moses commanded a practice, not a feeling—remember deliberately, and pass it on.\n\nMen are especially prone to this forgetting. We measure our lives by the last quarter, the last review, the last hard conversation. When work tightens or a relationship cools, we conclude that God has been absent all along, forgetting the years of provision, the prayers answered slowly, the near-misses we never even knew about. Ingratitude is rarely a decision; it is a drift. And a drifting man becomes anxious, demanding, and brittle, because he has no evidence in his memory that God has ever come through.\n\nThe remedy is disciplined remembrance. Keep a record—a journal, a folder, a list of God's faithfulness you can read on a bad Tuesday. Rehearse it out loud with your family so your children inherit your testimony, not just your anxiety. When you face a decision, ask what God has already done rather than only what He might do. Remembering is not nostalgia; it is theology applied to the memory. It steadies the heart by anchoring hope in God's character rather than in present circumstances.\n\nA man who remembers well worries less. He has a track record to consult. Today, before the day's demands crowd in, name three specific mercies God has given you—and tell someone.\n\n## Prayer\n\nFather, we confess how quickly we forget Your faithfulness. Guard our memories, and teach us to rehearse Your mercies to our families. Anchor our hope in what You have already done, that we may face today with steady hearts. Amen.\n\n## One-Line Application\n\nWrite down three of God's past mercies today and tell your family.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}

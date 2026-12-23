@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-25",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 326,
+  "theme": null,
+  "content_markdown": "# The Strength of a Hidden Life\n\n## Scripture\n\n\"Your life is now hidden with Christ in God.\" — Colossians 3:3\n\n## Reflection\n\nOn Christmas morning, the world celebrates with noise—carols, crowds, wrapping paper, and the clatter of a full house. But if you look closely at the story, God's greatest work began in obscurity. A virgin in a small town. A baby in a borrowed feeding trough. A family fleeing under cover of night. Heaven's most significant act entered the world almost unnoticed.\n\nMost of what God is doing in you is hidden too. The quiet patience you show your family. The temptation you resist when no one is watching. The prayer you pray alone in the dark. The integrity you keep when cutting corners would be easier and no one would know. None of it makes headlines. None of it gets applause. But Scripture says your life is *hidden with Christ in God*—secure, treasured, and being shaped by a Father who sees in secret.\n\nMen are tempted to measure their lives by what is visible: income, title, influence, the impression they leave on a room. But God's economy runs differently. He builds character in the unseen places, and He rewards what no one else notices. The hidden life is not a wasted life; it is the foundation of everything that lasts.\n\nThis Christmas, resist the pressure to perform. Let the quiet work continue—the faithfulness, the restraint, the love that asks nothing in return. What is hidden in Christ is never lost. It is being kept, and one day it will be revealed in glory.\n\n## Prayer\n\nFather, thank You that our lives are hidden with Christ in You. Teach us to be faithful in the unseen places, trusting that what You build in secret will one day be revealed. Keep us from the need to be noticed. Amen.\n\n## One-Line Application\n\nBe faithful in the unseen today; God sees and keeps what is hidden.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}

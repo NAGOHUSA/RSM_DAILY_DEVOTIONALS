@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-09",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 326,
+  "theme": null,
+  "content_markdown": "# The Strength of a Shared Load\n\n## Scripture\n\n\"Two are better than one, because they have a good return for their labor: If either of them falls down, one can help the other up. But pity anyone who falls and has no one to help them up.\" — Ecclesiastes 4:9–10\n\n## Reflection\n\nSolomon's observation is plain, but many men quietly ignore it. We tend to carry our burdens alone, not because we are strong, but because we are proud. We fear that asking for help will look like weakness, or that admitting we are struggling will cost us respect. So we keep walking, and when we fall, we fall where no one can reach us.\n\nYet the Preacher calls isolation a pity, not a virtue. A man who insists on standing alone is not displaying strength; he is inviting a fall that no one will be there to catch. God never intended us to live that way. From the beginning He said it was not good for man to be alone, and He built His people into a body where each member needs the others.\n\nPractically, this means we should be honest with at least one or two trusted brothers about where we are actually struggling—our marriage, our finances, our temptations, our fear. We should also be the kind of man who notices when another has fallen and reaches down instead of walking past. And we must remember that the ultimate helper is Christ Himself, who did not stand aloof from our weakness but entered it, carried our load to the cross, and lifts us up by His grace.\n\n## Prayer\n\nFather, we confess how often we carry our burdens alone out of pride. Give us the humility to ask for help and the love to lift others when they fall, trusting that You are our true Helper in Christ. Amen.\n\n## One-Line Application\n\nLet one trusted brother know where you are struggling this week.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}

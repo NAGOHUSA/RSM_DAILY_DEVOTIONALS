@@ -182,6 +182,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://rocksolidman.org/blog/2026-12-09/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://rocksolidman.org/blog/2026-12-08/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>yearly</changefreq>
@@ -220,6 +226,12 @@
   <url>
     <loc>https://rocksolidman.org/blog/2026-12-02/</loc>
     <lastmod>2026-12-02</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://rocksolidman.org/blog/2026-12-01/</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>

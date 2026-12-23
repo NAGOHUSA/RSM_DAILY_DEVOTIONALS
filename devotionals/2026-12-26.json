@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-26",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 382,
+  "theme": null,
+  "content_markdown": "# The Courage to Speak Plainly\n\n## Scripture\n\n“Therefore each of you must put off falsehood and speak truthfully to your neighbor, for we are all members of one body.” — Ephesians 4:25\n\n## Reflection\n\nMost men do not tell outright lies. We tell *comfortable* ones: the cheerful “I’m fine” when we are not, the vague answer that keeps the peace, the half-truth that spares us an awkward conversation. It feels like kindness. It is often cowardice wearing kindness as a coat.\n\nPaul’s reasoning is striking. He does not ground honesty in ethics alone, but in identity: we are members of one body. A hand that hides an injury from the arm does not protect the body; it endangers it. When you conceal a struggle, a debt, a failure, or a resentment from the men and women who share your life, you are not shielding them. You are withholding what the body needs to heal.\n\nPractically, this begins small. Answer the “How are you, really?” question with one honest sentence. Name the thing you have been circling for weeks to the brother who has earned the right to hear it. Tell your spouse what is actually weighing on you before it hardens into distance. Speak plainly to your children about your own failures, so they learn that truth is survivable in your house.\n\nThis is not license for blunt cruelty. Truth spoken without love is just another way of hiding—behind correctness. But love without truth is not love; it is management. The man who speaks plainly must also be the man who stays, who receives the same honesty back, and who does not use another’s confession as ammunition.\n\nAsk yourself where the fog has settled. There is one conversation you have been avoiding. The Spirit who lives in you is not the author of confusion but of clarity. Truth-telling is not the end of your peace; it is the road to it.\n\n## Prayer\n\nFather, we confess the small lies that keep us safe and alone. Give us courage to speak plainly and grace to hear plainly, trusting that your truth makes us whole rather than exposed. Unite us as one body in honesty and love. Amen.\n\n## One-Line Application\n\nName one truth you have been softening—and say it plainly this week.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
