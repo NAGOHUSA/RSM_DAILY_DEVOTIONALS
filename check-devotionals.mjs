@@ -53,6 +53,16 @@ for (const [name, file] of [["Events list", "calendar-events.json"], ["Podcast l
   catch { problems.push(`${name} (${file}) can't be read, so the app can't show it.`); }
 }
 
+// The pages can load and still be old: publishing to Firebase failed unnoticed from Dec 8 to Dec 23, 2026.
+{
+  const r = await get(`${SITE}blog/posts.json`);
+  let latest = "";
+  try { latest = JSON.parse(r.text).posts[0].date; } catch { /* reported below */ }
+  if (!latest) problems.push("The website's devotional list can't be read.");
+  else if (latest < addDays(today, -1)) problems.push(`The website has not updated since ${latest}. Publishing to Firebase is probably failing: see "Deploy to Firebase Hosting" under Actions.`);
+  else good.push(`The website is up to date (latest devotional page ${latest}).`);
+}
+
 const report = (problems.length ? `**Needs attention**\n\n${problems.map((p) => `- ${p}`).join("\n")}\n\n` : "") + `**Working**\n\n${good.map((g) => `- ${g}`).join("\n")}\n`;
 console.log(report);
 if (process.env.PROBLEMS_FILE) await fs.writeFile(process.env.PROBLEMS_FILE, problems.length ? report : "");
