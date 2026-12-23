@@ -1,8 +1,14 @@
 // generate-devotional.js — Multi-provider DeepSeek → OpenAI → Groq (low-cost daily)
 // Node 18+ (global fetch). No external deps.
+//
+// Keeps a buffer: writes every missing day from DEVOTIONAL_DAYS_BACK ago to DEVOTIONAL_DAYS_AHEAD from today
+// (Eastern dates), and never overwrites a day that already exists. GitHub often starts scheduled jobs many
+// hours late, so writing days ahead is what guarantees the app has a devotional each morning.
+// Set DEVOTIONAL_DATE=YYYY-MM-DD to rewrite one specific day.
 
 import fs from "node:fs/promises";
 import path from "node:path";
+import { validateDevotional, titleOf, refOf, addDays, easternToday, DATE_FILE } from "./devotional-rules.mjs";
 
 // ===== Provider order (edit via env if you like) =====
 const PROVIDERS = (process.env.DEVOTIONAL_PROVIDERS || "deepseek,openai,groq")
@@ -18,6 +24,10 @@ const TEMPERATURE = Number(process.env.DEVOTIONAL_TEMPERATURE || 0.7);
 const TIMEOUT_MS  = Number(process.env.DEVOTIONAL_TIMEOUT_MS  || 25000);
 const MAX_ATTEMPTS_PER_PROVIDER = Number(process.env.DEVOTIONAL_MAX_ATTEMPTS || 2);
 const THEME = process.env.DEVO_THEME || "";
+const DAYS_AHEAD = Number(process.env.DEVOTIONAL_DAYS_AHEAD || 7);
+const DAYS_BACK  = Number(process.env.DEVOTIONAL_DAYS_BACK  || 30);
+const ONE_DATE   = (process.env.DEVOTIONAL_DATE || "").trim();
+const DIR = path.join(process.cwd(), "devotionals");
 
 // ===== Provider config =====
 const DS = {
@@ -34,7 +44,7 @@ const OA = {
 
 const GQ = {
   apiKey: process.env.GROQ_API_KEY,
-  model:  process.env.GROQ_MODEL || "llama-3.1-8b-instant",
+  model:  process.env.GROQ_MODEL || "openai/gpt-oss-20b",
   // Groq uses an OpenAI-compatible endpoint:
   url:    "https://api.groq.com/openai/v1/chat/completions",
 };
@@ -42,28 +52,26 @@ const GQ = {
 // ===== Recent devotionals (2026-11-10) =====
 // The model kept circling back to the same themes and verses (8 of 9 early-November posts were about "waiting").
 // Near-duplicate posts hurt search ranking and bore readers, so the prompt lists the last 30 to steer away from.
-async function recentDevotionals(n = 30) {
-  try {
-    const dir = path.join(process.cwd(), "devotionals");
-    const files = (await fs.readdir(dir)).filter(f => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort().slice(-n);
-    const out = [];
-    for (const f of files) {
-      try {
-        const md = String(JSON.parse(await fs.readFile(path.join(dir, f), "utf8")).content_markdown || "");
-        const title = (md.match(/^#\s+(.+)$/m) || [])[1] || "";
-        const ref = (md.match(/[—–-]\s*((?:[1-3]\s)?[A-Z][a-z]+(?:\s[A-Z][a-z]+)?\s\d{1,3}:\d{1,3}(?:[-–]\d{1,3})?)/) || [])[1] || "";
-        if (title) out.push(ref ? `${title.trim()} (${ref})` : title.trim());
-      } catch { /* skip unreadable file */ }
-    }
-    return out;
-  } catch { return []; }
+// Uses the days closest to the one being written, so a refilled gap also avoids what follows it.
+async function recentDevotionals(dateISO, n = 30) {
+  const gap = (d) => Math.abs(Date.parse(d) - Date.parse(dateISO));
+  const days = (await fs.readdir(DIR)).filter(f => DATE_FILE.test(f)).map(f => f.slice(0, 10))
+    .filter(d => d !== dateISO).sort((a, b) => gap(a) - gap(b)).slice(0, n);
+  const out = [];
+  for (const d of days) {
+    try {
+      const md = String(JSON.parse(await fs.readFile(path.join(DIR, `${d}.json`), "utf8")).content_markdown || "");
+      if (titleOf(md)) out.push({ title: titleOf(md), ref: refOf(md) });
+    } catch { /* skip unreadable file */ }
+  }
+  return out;
 }
 
 // ===== Prompt =====
 function devotionalMessages(dateISO, recent = []) {
   const themeLine = THEME ? `Theme: ${THEME}\n` : "";
   const avoidLine = recent.length
-    ? "Recent devotionals (do NOT reuse these titles, scripture passages or main themes; pick a different book of the Bible and a fresh topic men face):\n- " + recent.join("\n- ") + "\n"
+    ? "Recent devotionals (do NOT reuse these titles, scripture passages or main themes; pick a different book of the Bible and a fresh topic men face):\n- " + recent.map(d => d.ref ? `${d.title} (${d.ref})` : d.title).join("\n- ") + "\n"
     : "";
   return [
     {
@@ -86,8 +94,8 @@ function devotionalMessages(dateISO, recent = []) {
         `Date: ${dateISO}`,
         themeLine,
         avoidLine,
-        "Output using exactly these headers:",
-        "# Title",
+        "Output using exactly these headers (replace the first line with the devotional's actual title):",
+        "# <the title>",
         "",
         "## Scripture",
         "",
@@ -193,7 +201,10 @@ async function tryGroq(messages) {
   for (let attempt = 1; attempt <= MAX_ATTEMPTS_PER_PROVIDER; attempt++) {
     const { ok, status, text } = await postJSON(
       GQ.url,
-      { model: GQ.model, messages, temperature: TEMPERATURE, max_tokens: MAX_TOKENS },
+      // gpt-oss models spend part of the limit on reasoning, so they need more room than the others.
+      GQ.model.startsWith("openai/gpt-oss")
+        ? { model: GQ.model, messages, temperature: TEMPERATURE, max_tokens: MAX_TOKENS + 1500, reasoning_effort: "low" }
+        : { model: GQ.model, messages, temperature: TEMPERATURE, max_tokens: MAX_TOKENS },
       { Authorization: `Bearer ${GQ.apiKey}` },
       TIMEOUT_MS
     );
@@ -217,33 +228,66 @@ async function tryGroq(messages) {
 }
 
 // ===== Main =====
-async function main() {
-  const dateISO = new Date().toISOString().slice(0, 10);
-  const messages = devotionalMessages(dateISO, await recentDevotionals());
+const CALLERS = { deepseek: tryDeepSeek, openai: tryOpenAI, groq: tryGroq };
+const TRIES_PER_PROVIDER = 2; // a draft that breaks the rules gets one more try before the next provider
+const providerProblems = new Map();
 
-  const errors = [];
+async function exists(file) { return fs.access(file).then(() => true, () => false); }
+
+async function datesToWrite() {
+  if (ONE_DATE) {
+    if (!DATE_FILE.test(`${ONE_DATE}.json`)) throw new Error(`DEVOTIONAL_DATE must be YYYY-MM-DD, got "${ONE_DATE}"`);
+    return [ONE_DATE];
+  }
+  const today = easternToday();
+  const order = [];
+  for (let i = 0; i <= DAYS_AHEAD; i++) order.push(addDays(today, i)); // today first: it matters most
+  for (let i = 1; i <= DAYS_BACK; i++) order.push(addDays(today, -i));
+  const missing = [];
+  for (const d of order) if (!(await exists(path.join(DIR, `${d}.json`)))) missing.push(d);
+  return missing;
+}
+
+async function writeDay(dateISO) {
+  const recent = await recentDevotionals(dateISO);
+  const messages = devotionalMessages(dateISO, recent);
   for (const p of PROVIDERS) {
-    try {
-      if (p === "deepseek")  return await writeResult(await tryDeepSeek(messages), dateISO);
-      if (p === "openai")    return await writeResult(await tryOpenAI(messages),   dateISO);
-      if (p === "groq")      return await writeResult(await tryGroq(messages),     dateISO);
-      console.warn(`Unknown provider "${p}" — skipping`);
-    } catch (e) {
-      errors.push(`${p}: ${e.code || ""} ${e.message}`);
-      console.warn(`Provider ${p} failed: ${e.message}`);
-      continue;
+    const call = CALLERS[p];
+    if (!call) { console.warn(`Unknown provider "${p}" - skipping`); continue; }
+    if (providerProblems.has(p)) continue; // already failed in this run; don't ask again for every day
+    for (let t = 1; t <= TRIES_PER_PROVIDER; t++) {
+      let result;
+      try { result = await call(messages); }
+      catch (e) {
+        const why = `${e.code || ""} ${e.message}`.trim().replace(/\s+/g, " ").slice(0, 200);
+        console.warn(`::warning title=Devotional AI provider ${p} failed::${why}`);
+        providerProblems.set(p, why);
+        break;
+      }
+      const problems = validateDevotional(result.content, recent);
+      if (!problems.length) { await writeResult(result, dateISO); return true; }
+      console.warn(`${dateISO}: ${p} draft ${t} rejected: ${problems.join("; ")}`);
     }
   }
-  throw new Error(`All providers failed. Details: ${errors.join(" | ")}`);
+  return false;
+}
+
+async function main() {
+  const dates = await datesToWrite();
+  if (!dates.length) { console.log("Every day in the window is already written."); return; }
+  console.log(`Writing ${dates.length} day(s): ${dates.join(", ")}`);
+  const failed = [];
+  for (const d of dates) if (!(await writeDay(d))) failed.push(d);
+  if (failed.length) {
+    // Days that did succeed are still committed; check-devotionals.mjs raises the alarm if the buffer runs low.
+    console.error(`::error title=Devotionals not written::${failed.join(", ")}`);
+    if (failed.length === dates.length) process.exitCode = 1;
+  }
 }
 
 async function writeResult({ provider, model, content }, dateISO) {
   const wc = wordCount(content);
-  if (wc < 120) throw new Error(`Too short (${wc} words) from ${provider}`);
-
-  const outDir = path.resolve("devotionals");
-  await fs.mkdir(outDir, { recursive: true });
-  const outPath = path.join(outDir, `${dateISO}.json`);
+  const outPath = path.join(DIR, `${dateISO}.json`);
   const payload = {
     date: dateISO,
     provider,

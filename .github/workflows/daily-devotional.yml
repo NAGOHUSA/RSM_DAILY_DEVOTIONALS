@@ -2,8 +2,22 @@ name: Generate Rock Solid Man Devotional
 
 on:
   schedule:
-    - cron: '0 10 * * *'   # 00:00 UTC daily
-  workflow_dispatch: {}
+    # Four tries a day. GitHub can start these many hours late, so the job writes a week ahead and each
+    # run only fills in days that are missing; most runs just publish the day's web page.
+    - cron: '17 5,8,11,17 * * *'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Rewrite one day (YYYY-MM-DD). Leave empty to fill in missing days.'
+        required: false
+        default: ''
+
+concurrency:
+  group: daily-devotional
+  cancel-in-progress: false
+
+permissions:
+  contents: write
 
 jobs:
   generate-devotional:
@@ -19,10 +33,13 @@ jobs:
 
       # No npm install needed — script uses native fetch only.
 
-      - name: ✨ Generate Rock Solid Man Devotional (OpenAI → Groq → DeepSeek)
+      - name: ✨ Generate Rock Solid Man Devotional (DeepSeek → OpenAI → Groq)
         env:
-          # Try OpenAI first (cheap & stable), then Groq, then DeepSeek
-          DEVOTIONAL_PROVIDERS: openai,groq,deepseek
+          # DeepSeek has written every devotional since November 2026; the others are backups.
+          DEVOTIONAL_PROVIDERS: deepseek,openai,groq
+          DEVOTIONAL_DAYS_AHEAD: "7"
+          DEVOTIONAL_DAYS_BACK: "30"
+          DEVOTIONAL_DATE: ${{ inputs.date }}
 
           # OpenAI
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -30,9 +47,9 @@ jobs:
 
           # Groq
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          GROQ_MODEL: llama-3.1-8b-instant
+          GROQ_MODEL: openai/gpt-oss-20b
 
-          # DeepSeek (keep last if you’re low on balance)
+          # DeepSeek
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           DEEPSEEK_MODEL: deepseek-chat
 
@@ -41,10 +58,12 @@ jobs:
           DEVOTIONAL_TEMPERATURE: "0.7"
           DEVOTIONAL_WORDS_MIN: "320"
           DEVOTIONAL_WORDS_MAX: "420"
-          DEVOTIONAL_TIMEOUT_MS: "25000"
+          DEVOTIONAL_TIMEOUT_MS: "60000"
           DEVOTIONAL_MAX_ATTEMPTS: "2"
           # Optional theme for a season:
           # DEVO_THEME: "steadfastness"
+        id: generate
+        continue-on-error: true   # today's page must still publish from the buffer if every AI provider is down
         run: node generate-devotional.js
 
       # Publishes every devotional as its own indexable page at /blog/YYYY-MM-DD/ and refreshes
@@ -53,7 +72,14 @@ jobs:
         run: node generate-blog.js
 
       - name: ✅ Commit results
-        uses: stefanzweifel/git-auto-commit-action@v7
-        with:
-          commit_message: "chore(devotional): add Rock Solid Man devotional for $(date -u +'%Y-%m-%d')"
-          file_pattern: devotionals/*.json blog sitemap.xml
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add devotionals blog sitemap.xml
+          if git diff --cached --quiet; then echo "Nothing new to publish."; exit 0; fi
+          git commit -m "chore(devotional): publish through $(TZ=America/New_York date +%F)"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase origin main
+          done
+          exit 1
