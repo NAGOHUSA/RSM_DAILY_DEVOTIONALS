@@ -1,0 +1,42 @@
+name: Watch the site and devotionals
+
+# Checks what the app and website actually serve. If something is wrong it opens ONE issue, assigned to the owner
+# (GitHub emails him), keeps it up to date, and closes it by itself when everything works again.
+on:
+  schedule:
+    - cron: '41 9,13,21 * * *'
+  workflow_dispatch: {}
+
+concurrency:
+  group: content-watch
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+      - name: Check
+        env:
+          PROBLEMS_FILE: ${{ runner.temp }}/problems.md
+        run: node check-devotionals.mjs | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Open, update or close the alert
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          PROBLEMS_FILE: ${{ runner.temp }}/problems.md
+        run: |
+          title="Rock Solid Man needs attention"
+          open=$(gh issue list --state open --author "app/github-actions" --json number,title --jq ".[] | select(.title==\"$title\") | .number" | head -1)
+          if [ -s "$PROBLEMS_FILE" ]; then
+            if [ -n "$open" ]; then gh issue edit "$open" --body-file "$PROBLEMS_FILE"
+            else gh issue create --title "$title" --body-file "$PROBLEMS_FILE" --assignee "$GITHUB_REPOSITORY_OWNER"; fi
+          elif [ -n "$open" ]; then
+            gh issue close "$open" --comment "Everything is working again."
+          fi

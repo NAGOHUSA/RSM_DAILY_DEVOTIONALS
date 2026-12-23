@@ -75,9 +75,12 @@ function description(md, title, ref) {
   return d;
 }
 
+// Devotionals are written up to a week ahead for the app; a page is only published once its day starts (Eastern).
+const TODAY = process.env.BLOG_TODAY || new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+
 function load() {
   const posts = [];
-  for (const f of fs.readdirSync(SRC).filter((x) => /^\d{4}-\d{2}-\d{2}\.json$/.test(x)).sort()) {
+  for (const f of fs.readdirSync(SRC).filter((x) => /^\d{4}-\d{2}-\d{2}\.json$/.test(x) && x.slice(0, 10) <= TODAY).sort()) {
     let d;
     try { d = JSON.parse(fs.readFileSync(path.join(SRC, f), 'utf8')); } catch (e) { console.warn('skip (not valid JSON):', f); continue; }
     const md = String(d.content_markdown || '');
