@@ -41,7 +41,7 @@ jobs:
       - name: 🟢 Setup Node
         uses: actions/setup-node@v5
         with:
-          node-version: '20'
+          node-version: '22'   # firebase-tools 16 needs 22 or newer
 
       - name: 🚀 Deploy hosting
-        run: npx --yes firebase-tools@latest deploy --only hosting --project nagoh-rocksolidman --non-interactive
+        run: npx --yes firebase-tools@16 deploy --only hosting --project nagoh-rocksolidman --non-interactive

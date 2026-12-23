@@ -51,9 +51,9 @@ const GQ = {
 
 // ===== Recent devotionals (2026-11-10) =====
 // The model kept circling back to the same themes and verses (8 of 9 early-November posts were about "waiting").
-// Near-duplicate posts hurt search ranking and bore readers, so the prompt lists the last 30 to steer away from.
+// Near-duplicate posts hurt search ranking and bore readers, so the prompt lists the 60 nearest days to steer away from.
 // Uses the days closest to the one being written, so a refilled gap also avoids what follows it.
-async function recentDevotionals(dateISO, n = 30) {
+async function recentDevotionals(dateISO, n = 60) {
   const gap = (d) => Math.abs(Date.parse(d) - Date.parse(dateISO));
   const days = (await fs.readdir(DIR)).filter(f => DATE_FILE.test(f)).map(f => f.slice(0, 10))
     .filter(d => d !== dateISO).sort((a, b) => gap(a) - gap(b)).slice(0, n);
