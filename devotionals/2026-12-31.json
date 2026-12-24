@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-31",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 392,
+  "theme": null,
+  "content_markdown": "# The Strength of a Guarded Mind\n\n## Scripture\n\n\"Finally, brothers, whatever is true, whatever is honorable, whatever is just, whatever is pure, whatever is lovely, whatever is commendable—if there is any excellence, if there is anything worthy of praise—think about these things.\" — Philippians 4:8\n\n## Reflection\n\nA man's mind is never neutral ground. Every day it is being fed—by headlines, by conversations in the truck cab, by the scrolling thumb at midnight, by the quiet rehearsing of old grievances. Paul writes this verse from a prison cell, not a comfortable study, and he is not asking for positive thinking. He is asking for disciplined thinking. The word he uses means to reckon, to calculate, to set the mind deliberately on something. It is work.\n\nNotice that Paul does not say \"feel these things.\" He says think. Feelings follow attention the way a shadow follows a body. If a man fills his mind with what is false, ugly, and dishonorable, he should not be surprised when his temper shortens and his hope sags. The mind is a garden; whatever is planted grows, and weeds do not need encouragement.\n\nPractically, this means a man must decide what enters. Guard the hours before sleep. Choose what plays in the car. When a bitter thought arrives, do not host it—turn it toward something true and praiseworthy. This is not denial of reality; it is refusal to let reality have the final word. A surgeon thinks about the wound because he must, but he also thinks about healing, or he cannot operate.\n\nAnd there is a deeper comfort here. The mind set on these things is not merely managed; it is guarded. Paul says the peace of God will stand watch over the heart and mind in Christ Jesus (v. 7). We do the thinking; God does the keeping. So a man need not white-knuckle his thoughts into purity. He simply turns them, again and again, toward what is worthy—and finds that peace has taken up its post at the gate.\n\n## Prayer\n\nFather, we confess our minds drift toward what is false and ugly. Teach us to think deliberately on what is true and praiseworthy, and guard our hearts with your peace. In Jesus' name, amen.\n\n## One-Line Application\n\nChoose today what your mind will feed on, and turn it toward what is worthy.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
