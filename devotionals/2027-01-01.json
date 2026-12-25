@@ -1,0 +1,20 @@
+{
+  "date": "2027-01-01",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 320,
+  "theme": null,
+  "content_markdown": "# The Discipline of a Steady Pace\n\n## Scripture\n\n> \"Let us not become weary in doing good, for at the proper time we will reap a harvest if we do not give up.\" — Galatians 6:9\n\n## Reflection\n\nMost men do not fail in a single dramatic collapse. They drift. The gym membership lapses quietly. The daily Bible reading becomes weekly, then occasional. The hard conversation with a teenager gets postponed one more month. No one decides to quit; we simply slow down until stopping feels natural. Paul names the real danger: weariness in doing good. Not rebellion, not scandal—just exhaustion.\n\nNotice what he does not say. He does not promise that faithfulness will feel rewarding along the way. He says the harvest comes \"at the proper time\"—a time we do not set. That is the hard part for men who measure progress. We want visible returns: the account growing, the project closing, the respect earned. But much of the good we do—praying for a prodigal, keeping a promise no one notices, showing up for a marriage that has gone quiet—produces nothing we can measure this week.\n\nSo pace yourself like a man who intends to finish. A steady pace is not laziness; it is wisdom. The farmer does not dig up the seed to check on it. He waters, waits, and trusts the season. Do the same. Keep the small obediences. Guard your rest so your labor lasts. And when you feel the pull to stop, remember: the weariness you feel is not evidence that the work is pointless. It is evidence that you are still in the field.\n\n## Prayer\n\nFather, keep our hands steady and our hearts from growing hard. When the harvest seems far off, give us grace to keep sowing in faith, trusting Your timing and Your faithfulness. Amen.\n\n## One-Line Application\n\nDo the next faithful thing today, and let God keep the calendar.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
