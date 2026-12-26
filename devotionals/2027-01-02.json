@@ -1,0 +1,20 @@
+{
+  "date": "2027-01-02",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 388,
+  "theme": null,
+  "content_markdown": "# The Courage to Ask for Help\n\n## Scripture\n\n\"Two are better than one, because they have a good reward for their toil. For if they fall, one will lift up his fellow. But woe to him who is alone when he falls and has not another to lift him up!\" — Ecclesiastes 4:9–10\n\n## Reflection\n\nMany men carry a quiet conviction that needing help is a failure of strength. We were raised to be the one who lifts, not the one who is lifted—to fix, provide, and hold things together without complaint. So when the weight grows heavy, we do what seems manly: we shoulder it alone, tell no one, and call it endurance. But Solomon, writing under the Spirit's inspiration, calls that condition by its true name: *woe*. Not weakness. Woe.\n\nNotice the picture in these verses. The man who falls is not shamed for falling; the tragedy is that no one is near enough to lift him. Isolation, not stumbling, is the real danger. God never designed us to run the race solo. He gave us brothers, pastors, spouses, and friends precisely so that when one of us goes down, another hand is already reaching. Asking for help is not the opposite of strength—it is the humility that keeps strength from collapsing under its own pride.\n\nPractically, this means we must let people close enough to see when we are struggling. That may mean telling a trusted brother the truth about your marriage, your finances, your temper, or your weariness—before it becomes a crisis. It may mean admitting to your family that you cannot carry everything, and letting them serve you for a season. It may mean asking a pastor for counsel instead of pretending you have it handled. Pride says, \"I'll manage.\" Wisdom says, \"I need a hand.\" And remember: the One who lifts us ultimately is Christ, who fell under the weight of the cross so that we would never fall alone. Receiving help from others is receiving help from Him.\n\n## Prayer\n\nFather, forgive our pride that keeps us isolated. Give us the humility to ask for help and the grace to receive it, trusting that You lift us through Your people. In Jesus' name, amen.\n\n## One-Line Application\n\nLet a trusted brother see your load this week—and let him lift it.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
