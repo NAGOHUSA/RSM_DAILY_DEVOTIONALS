@@ -1,0 +1,20 @@
+{
+  "date": "2027-01-03",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 358,
+  "theme": null,
+  "content_markdown": "# The Discipline of a Tamed Tongue\n\n## Scripture\n\n“When words are many, transgression is not lacking, but whoever restrains his lips is prudent.” — Proverbs 10:19 (ESV)\n\n## Reflection\n\nA man’s words are the truest measure of his self-control. We can manage our schedules and our budgets, yet one unguarded sentence in a meeting, at the dinner table, or in a text message can undo years of careful reputation. Solomon’s observation is blunt: talk too much and sin will find you. This is not a call to silence but to prudence—the deliberate restraint of a man who knows his own heart is prone to pride, exaggeration, and defensiveness.\n\nConsider where our words multiply. We fill silence in conversations because we fear looking unsure. We rehearse grievances aloud and inflame them. We offer opinions on matters we have not examined. Each extra sentence is another door through which folly may enter. The prudent man, by contrast, weighs his words before releasing them. He asks: Is this true? Is it necessary? Is it kind? Is it mine to say? Often the wisest reply is a brief one, or none at all.\n\nRestraint is not weakness. It is strength under command. Jesus stood before His accusers and spoke little, yet His few words carried eternal weight. A man who can hold his tongue when provoked is a man who trusts God to defend him rather than needing to defend himself. He does not have to win every argument or correct every error. He can listen, pause, and speak only what builds up.\n\nPractically, try this: before speaking in a tense moment, take one slow breath and ask whether your words will still seem wise an hour from now. Let your speech be fewer and weightier. Your family, your coworkers, and your own conscience will thank you.\n\n## Prayer\n\nFather, we confess that our words often outrun our wisdom. Teach us to restrain our lips, to speak less and listen more, and to let our few words be true, gentle, and timely. Guard our tongues for Your glory. Amen.\n\n## One-Line Application\n\nSpeak less today; make every word count for good.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
