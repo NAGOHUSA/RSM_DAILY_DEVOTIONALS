@@ -1,0 +1,20 @@
+{
+  "date": "2027-01-04",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 329,
+  "theme": null,
+  "content_markdown": "# The Strength of a Humble Heart\n\n## Scripture\n\n\"All of you, clothe yourselves with humility toward one another, because, 'God opposes the proud but shows favor to the humble.'\" — 1 Peter 5:5\n\n## Reflection\n\nPeter writes to scattered believers under pressure and gives them a garment to put on: humility. It is not self-loathing or passive weakness. It is the deliberate, daily choice to stop competing for the top seat and to serve the person in front of you. A man who clothes himself in humility still works hard, still leads, still makes decisions—but he does it without needing to be the hero of every story.\n\nThe stakes are high. Scripture says God opposes the proud. That is not a mild disapproval; it is active resistance. Pride puts us on the wrong side of the one whose favor we most need. But humility draws grace. God does not merely tolerate the humble man; He gives him more than he deserves.\n\nPractically, humility looks like listening before you answer, admitting when you were wrong without being asked, letting another man receive credit, and asking for forgiveness before the sun goes down. It looks like serving your wife and children in ways no one will notice. It looks like doing the unseen work faithfully, because you are working for Christ and not for an audience.\n\nThe proud man is always defending himself, always comparing, always exhausted. The humble man has laid down the burden of self-promotion and found that God's favor is a lighter load than his own reputation. Put on humility today—not as a costume for an hour, but as clothing you wear into every room.\n\n## Prayer\n\nFather, we confess our pride and our need to be seen. Clothe us in humility today, that we may serve one another gladly and receive Your grace. Guard us from resisting You. In Jesus' name, amen.\n\n## One-Line Application\n\nTrade self-promotion for service today; God gives grace to the humble.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
