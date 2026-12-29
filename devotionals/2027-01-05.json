@@ -1,0 +1,20 @@
+{
+  "date": "2027-01-05",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 356,
+  "theme": null,
+  "content_markdown": "# The Discipline of a Softened Heart\n\n## Scripture\n\n“I will give you a new heart and put a new spirit in you; I will remove from you your heart of stone and give you a heart of flesh.” — Ezekiel 36:26\n\n## Reflection\n\nStone doesn’t happen overnight. It forms slowly—layer upon layer of disappointment, of being passed over, of swallowing hard words and deciding it’s easier not to feel. Many of us men have built that callus on purpose. It kept us steady when things fell apart. But the same hardness that protected us now keeps out the people we love, and even the voice of God.\n\nEzekiel’s promise is not a call to try harder at tenderness. It is God’s own work: “I will remove… I will give.” The softening of a man’s heart is grace before it is discipline. Yet grace invites a response. We cooperate with the new heart by refusing the small hardening that happens daily—the sarcastic reply, the withdrawal into work, the silent treatment, the refusal to say “that hurt me.” Each one adds a little stone.\n\nPractically, this means naming what we have numbed. Where have you stopped feeling? A marriage gone quiet, a friendship you let drift, a conviction you’ve learned to talk around? Bring it into the light with one trusted brother, or with your wife, and say it plainly. Let tears come if they come; that is not weakness but evidence of flesh instead of stone. Ask God each morning for a heart that can still be moved—by His Word, by another’s pain, by your own need.\n\nA soft heart is not a fragile one. It is a heart that has stopped defending itself and started trusting the One who promised to do the surgery.\n\n## Prayer\n\nFather, we confess the stone we have allowed to form. Take it from us. Give us hearts of flesh that feel what You feel and love what You love. Soften us where we have grown hard, and keep us tender toward You and one another. Amen.\n\n## One-Line Application\n\nAsk God today to soften one place you’ve let harden.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
