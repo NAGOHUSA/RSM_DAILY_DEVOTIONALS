@@ -1,0 +1,20 @@
+{
+  "date": "2027-01-06",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 396,
+  "theme": null,
+  "content_markdown": "# The Courage to Be Corrected\n\n## Scripture\n\n\"Whoever loves discipline loves knowledge, but whoever hates correction is stupid.\" — Proverbs 12:1\n\n## Reflection\n\nThere is a particular sting in being corrected, and most men feel it keenly. We have built our reputations on being competent, on knowing the answer, on handling things ourselves. So when a wife points out a blind spot, a coworker flags an error, or a friend names a pattern we'd rather not see, our first instinct is rarely gratitude. It is defense. We explain, we minimize, we quietly file the correction away as opinion rather than truth.\n\nBut Solomon draws a sharp line here: the man who hates correction is not merely stubborn—he is foolish. The Hebrew word carries the weight of dullness, of a person who cannot perceive what is plainly before him. And that is exactly what happens to us. Pride dulls the senses. The man who cannot receive correction eventually cannot see himself, and a man who cannot see himself cannot grow.\n\nNotice the pairing: discipline and knowledge. Correction is one of God's primary instruments for shaping a man. It usually arrives through ordinary means—a spouse's honesty, a mentor's counsel, a child's question, a failure that exposes what we overlooked. These are not interruptions to our growth; they are the mechanism of it. To welcome correction is to welcome knowledge. To resent it is to choose blindness.\n\nPractically, this means we must learn to pause before we respond. When corrected, resist the reflex to explain. Ask instead: *Is there truth here?* Even a poorly delivered correction may carry a real word from God. And we should cultivate men around us who are willing to tell us the truth—then thank them when they do, rather than making them regret it. A man with no one brave enough to correct him is a man drifting unobserved.\n\nThe humble man is not the one who never errs; he is the one who can hear it and change.\n\n## Prayer\n\nFather, we confess that we resist correction and defend ourselves too quickly. Give us ears that welcome truth, even when it stings, and friends brave enough to speak it. Shape us into men who love knowledge more than appearing right. In Jesus' name, amen.\n\n## One-Line Application\n\nThank the person who corrects you today—and ask God for the humility to hear it.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
