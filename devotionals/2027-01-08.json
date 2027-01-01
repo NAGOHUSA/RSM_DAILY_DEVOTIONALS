@@ -1,0 +1,20 @@
+{
+  "date": "2027-01-08",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 375,
+  "theme": null,
+  "content_markdown": "# The Discipline of a Resting Heart\n\n## Scripture\n\n\"Come to me, all you who are weary and burdened, and I will take your rest upon you. Take my yoke upon you and learn from me, for I am gentle and humble in heart, and you will find rest for your souls.\" — Matthew 11:28–29\n\n## Reflection\n\nMany men carry a quiet exhaustion no one sees. We work, provide, lead, and solve, and somewhere along the way we begin to believe our worth is measured by our output. Rest starts to feel like laziness, and stillness feels like failure. We wear our busyness like armor, afraid that if we stop, everything will fall apart.\n\nBut Jesus speaks directly to the weary. He does not scold them for being tired or tell them to push harder. He invites them to come. Notice the strange pairing: a yoke is a tool of labor, yet He calls it rest. The rest He offers is not the absence of work but a different way of carrying it—yoked to Him rather than to our own striving. When we labor beside Christ, our identity no longer hangs on the results. He is gentle and humble in heart, and He does not drive His workers like a harsh master.\n\nPractically, this means a man can stop pretending he is the engine of his own life. Rest becomes an act of trust: laying down the phone, closing the laptop, sleeping without guilt, and telling God that the world will keep turning without our vigilance. Sabbath is not a reward for finishing; it is a confession that God is the one who finishes.\n\nAsk yourself honestly: what are you carrying that Christ never asked you to carry alone? Where have you confused exhaustion with faithfulness? The invitation stands today—not to do less for God, but to be carried by Him.\n\n## Prayer\n\nFather, we confess that we have worn our weariness like a badge. Teach us to come to Jesus and to lay down the burdens we were never meant to bear alone. Give our souls rest, and let our labor flow from trust rather than fear. In Christ's name, amen.\n\n## One-Line Application\n\nStop working as if God's love depends on your output.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
