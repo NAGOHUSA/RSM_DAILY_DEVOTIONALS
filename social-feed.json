@@ -1,6 +1,6 @@
 {
   "_howto": "The homepage feed mixes upcoming events, the Daily Word, videos, the podcast and these posts. Add your own posts (Facebook, Instagram, announcements) to \"posts\" — newest date shows first. platform can be: facebook, instagram, youtube, substack, site. url and image are optional. The \"auto\" list is filled every day by generate-social-feed.js (YouTube uploads + Substack posts) — don't edit it by hand.",
-  "generated_at": "2026-12-31T18:29:14.539Z",
+  "generated_at": "2027-01-01T18:45:48.685Z",
   "posts": [
     {
       "platform": "site",
@@ -33,57 +33,111 @@
   "auto": [
     {
       "platform": "youtube",
-      "date": "2026-12-31T01:07:25+00:00",
+      "date": "2026-12-31T21:50:57+00:00",
+      "title": "Breaking The Cycle: From Cartel to Christ",
+      "text": "Breaking The Cycle: From Cartel to Christ Watch the full video episode of the Rock Solid Man Podcast, a Christ-centered podcast helping men build their lives on Jesus Christ. Originally published: 2026-08-25 Visit Rock…",
+      "url": "https://www.youtube.com/watch?v=WfhwZZteucg",
+      "image": "https://i4.ytimg.com/vi/WfhwZZteucg/hqdefault.jpg",
+      "kind": "video"
+    },
+    {
+      "platform": "youtube",
+      "date": "2026-12-31T21:42:07+00:00",
+      "title": "Prepared For Prison; God’s Plan Was Different",
+      "text": "Prepared For Prison; God’s Plan Was Different Watch the full video episode of the Rock Solid Man Podcast, a Christ-centered podcast helping men build their lives on Jesus Christ. Originally published: 2026-08-31 Visit R…",
+      "url": "https://www.youtube.com/watch?v=pbrU-3aYasA",
+      "image": "https://i1.ytimg.com/vi/pbrU-3aYasA/hqdefault.jpg",
+      "kind": "video"
+    },
+    {
+      "platform": "youtube",
+      "date": "2026-12-31T21:31:45+00:00",
+      "title": "Loving Our Wives Like Christ - Part 2 of 2",
+      "text": "Loving Our Wives Like Christ - Part 2 of 2 Watch the full video episode of the Rock Solid Man Podcast, a Christ-centered podcast helping men build their lives on Jesus Christ. Originally published: 2026-08-17 Visit Rock…",
+      "url": "https://www.youtube.com/watch?v=_uXkz_z17kQ",
+      "image": "https://i4.ytimg.com/vi/_uXkz_z17kQ/hqdefault.jpg",
+      "kind": "video"
+    },
+    {
+      "platform": "youtube",
+      "date": "2026-12-31T21:16:54+00:00",
+      "title": "Found In The Wilderness (part 2 of 2)",
+      "text": "Found In The Wilderness (part 2 of 2) Watch the full video episode of the Rock Solid Man Podcast, a Christ-centered podcast helping men build their lives on Jesus Christ. Originally published: 2026-09-21 Visit Rock Soli…",
+      "url": "https://www.youtube.com/watch?v=Mc0JYTr91Cc",
+      "image": "https://i2.ytimg.com/vi/Mc0JYTr91Cc/hqdefault.jpg",
+      "kind": "video"
+    },
+    {
+      "platform": "youtube",
+      "date": "2026-12-31T21:16:37+00:00",
+      "title": "Found In The Wilderness (part 1 of 2)",
+      "text": "Found In The Wilderness (part 1 of 2) Watch the full video episode of the Rock Solid Man Podcast, a Christ-centered podcast helping men build their lives on Jesus Christ. Originally published: 2026-09-14 Visit Rock Soli…",
+      "url": "https://www.youtube.com/watch?v=_xhDNKJqHMc",
+      "image": "https://i4.ytimg.com/vi/_xhDNKJqHMc/hqdefault.jpg",
+      "kind": "video"
+    },
+    {
+      "platform": "youtube",
+      "date": "2026-12-31T20:48:21+00:00",
+      "title": "Rock Solid 6-When did being a good man become the same as being a nice man?",
+      "text": "Rock Solid 6-When did being a good man become the same as being a nice man? Watch the full video episode of the Rock Solid Man Podcast, a Christ-centered podcast helping men build their lives on Jesus Christ. Originally…",
+      "url": "https://www.youtube.com/watch?v=xfTNm1BeHj4",
+      "image": "https://i1.ytimg.com/vi/xfTNm1BeHj4/hqdefault.jpg",
+      "kind": "video"
+    },
+    {
+      "platform": "substack",
+      "date": "2026-12-30T23:57:56.000Z",
       "title": "Where Politics & Faith Meet (Dan Perdue) Part 1 of 2",
-      "text": "This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit rocksolidman.substack.com (https://rocksolidman.substack.com?utm_medium=podcast&utm_campaign=CTA_…",
-      "url": "https://www.youtube.com/watch?v=FGfIW2NOLfg",
-      "image": "https://i3.ytimg.com/vi/FGfIW2NOLfg/hqdefault.jpg",
-      "kind": "video"
+      "text": "episode 020",
+      "url": "https://rocksolidman.substack.com/p/where-politics-and-faith-meet-dan",
+      "image": null,
+      "kind": "podcast"
     },
     {
-      "platform": "youtube",
-      "date": "2026-12-22T00:21:34+00:00",
-      "title": "From Prison, To Losing a Child, to a New Life in Christ: A Redemption Story (Paul McIntyre Jr) Pa...",
-      "text": "This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit rocksolidman.substack.com (https://rocksolidman.substack.com?utm_medium=podcast&utm_campaign=CTA_…",
-      "url": "https://www.youtube.com/watch?v=gPGFoCkgZCA",
-      "image": "https://i4.ytimg.com/vi/gPGFoCkgZCA/hqdefault.jpg",
-      "kind": "video"
+      "platform": "substack",
+      "date": "2026-12-22T00:01:16.000Z",
+      "title": "From Prison, To Losing a Child, to a New Life in Christ: A Redemption Story (Paul McIntyre Jr) Part 2 of 2",
+      "text": "episode 019",
+      "url": "https://rocksolidman.substack.com/p/from-prison-to-losing-a-child-to-af6",
+      "image": null,
+      "kind": "podcast"
     },
     {
-      "platform": "youtube",
-      "date": "2026-12-15T03:25:40+00:00",
-      "title": "From Prison, to Losing a child, to a New Life in Christ: A Redemption Story (Paul McIntyre Jr) Pa...",
-      "text": "This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit rocksolidman.substack.com (https://rocksolidman.substack.com?utm_medium=podcast&utm_campaign=CTA_…",
-      "url": "https://www.youtube.com/watch?v=19QWaHbU2yc",
-      "image": "https://i2.ytimg.com/vi/19QWaHbU2yc/hqdefault.jpg",
-      "kind": "video"
+      "platform": "substack",
+      "date": "2026-12-15T02:50:06.000Z",
+      "title": "From Prison, to Losing a child, to a New Life in Christ: A Redemption Story (Paul McIntyre Jr) Part 1 of 2",
+      "text": "episode 018",
+      "url": "https://rocksolidman.substack.com/p/from-prison-to-losing-a-child-to",
+      "image": null,
+      "kind": "podcast"
     },
     {
-      "platform": "youtube",
-      "date": "2026-12-08T00:31:37+00:00",
+      "platform": "substack",
+      "date": "2026-12-08T00:01:09.000Z",
       "title": "From Baseball Standout to Small Town Pastor: A Life That Didn’t Go As Planned",
-      "text": "This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit rocksolidman.substack.com (https://rocksolidman.substack.com?utm_medium=podcast&utm_campaign=CTA_…",
-      "url": "https://www.youtube.com/watch?v=7YEKQ3ngusU",
-      "image": "https://i4.ytimg.com/vi/7YEKQ3ngusU/hqdefault.jpg",
-      "kind": "video"
+      "text": "Episode 017",
+      "url": "https://rocksolidman.substack.com/p/from-baseball-standout-to-small-town",
+      "image": null,
+      "kind": "podcast"
     },
     {
-      "platform": "youtube",
-      "date": "2026-11-25T12:48:19+00:00",
+      "platform": "substack",
+      "date": "2026-11-25T12:25:27.000Z",
       "title": "“Who Is This That Calls Me Lord” (Part 2 of 2 with Dusty Foskey)",
-      "text": "This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit rocksolidman.substack.com (https://rocksolidman.substack.com?utm_medium=podcast&utm_campaign=CTA_…",
-      "url": "https://www.youtube.com/watch?v=Y1g_wV2ZRdg",
-      "image": "https://i2.ytimg.com/vi/Y1g_wV2ZRdg/hqdefault.jpg",
-      "kind": "video"
+      "text": "episode 016",
+      "url": "https://rocksolidman.substack.com/p/who-is-this-that-calls-me-lord-part-09a",
+      "image": null,
+      "kind": "podcast"
     },
     {
-      "platform": "youtube",
-      "date": "2026-11-17T19:13:54+00:00",
+      "platform": "substack",
+      "date": "2026-11-17T03:28:04.000Z",
       "title": "“Who Is This That Calls Me Lord” (Part 1 of 2 with Dusty Foskey)",
-      "text": "This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit rocksolidman.substack.com (https://rocksolidman.substack.com?utm_medium=podcast&utm_campaign=CTA_…",
-      "url": "https://www.youtube.com/watch?v=0Sfj-Ij4CNA",
-      "image": "https://i1.ytimg.com/vi/0Sfj-Ij4CNA/hqdefault.jpg",
-      "kind": "video"
+      "text": "episode 015",
+      "url": "https://rocksolidman.substack.com/p/who-is-this-that-calls-me-lord-part",
+      "image": null,
+      "kind": "podcast"
     }
   ]
 }
