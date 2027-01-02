@@ -1,0 +1,20 @@
+{
+  "date": "2027-01-09",
+  "provider": "deepseek",
+  "model": "deepseek-chat",
+  "max_tokens": 750,
+  "temperature": 0.7,
+  "words": 351,
+  "theme": null,
+  "content_markdown": "# The Discipline of a Quiet Mind\n\n## Scripture\n\n\"Be still, and know that I am God.\" — Psalm 46:10\n\n## Reflection\n\nMost men I know are not lazy; they are loud inside. We carry the day's unfinished business into the night, replaying conversations, rehearsing tomorrow's hard meeting, drafting arguments we'll never have. The mind races even when the body lies still. Psalm 46 was written not for a quiet afternoon but for a city under siege — \"though the mountains fall into the heart of the sea\" (v. 2). Into that chaos comes one command: be still. The Hebrew carries the sense of letting your hands drop, of ceasing your striving. It is not passive resignation; it is active trust. God is not asking us to pretend the storm isn't real. He is asking us to stop fighting it as though the outcome rested on our grip.\n\nPractically, stillness is a discipline you can practice. Pick a fixed time — early morning before the house wakes, or the last ten minutes before sleep. Put the phone in another room. Open the Scripture, read one psalm slowly, and then simply sit. When the mind wanders to the inbox or the argument, name it before God and set it down again. This is not emptying your mind; it is filling it with the character of God. \"God is our refuge and strength, a very present help in trouble\" (v. 1). The stillness is where that truth moves from doctrine to experience. A man who learns to be quiet before God will find he is less frantic before men. He will speak less and listen more. He will sleep better. He will not need to control every outcome, because he has remembered who does.\n\n## Prayer\n\nFather, quiet our racing minds. Teach us to cease our striving and rest in who You are. When the day presses in, remind us that You are God and we are not. Give us stillness that produces trust. In Jesus' name, amen.\n\n## One-Line Application\n\nSet aside ten silent minutes today to remember that God is God.",
+  "meta": {
+    "version": "multi-provider-ds-oa-gq-1",
+    "constraints": {
+      "scripture_quote_words_max": 50,
+      "total_words_target": [
+        320,
+        420
+      ]
+    }
+  }
+}
