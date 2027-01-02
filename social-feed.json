@@ -1,6 +1,6 @@
 {
   "_howto": "The homepage feed mixes upcoming events, the Daily Word, videos, the podcast and these posts. Add your own posts (Facebook, Instagram, announcements) to \"posts\" — newest date shows first. platform can be: facebook, instagram, youtube, substack, site. url and image are optional. The \"auto\" list is filled every day by generate-social-feed.js (YouTube uploads + Substack posts) — don't edit it by hand.",
-  "generated_at": "2027-01-01T18:45:48.685Z",
+  "generated_at": "2027-01-02T17:17:05.806Z",
   "posts": [
     {
       "platform": "site",
@@ -84,60 +84,6 @@
       "url": "https://www.youtube.com/watch?v=xfTNm1BeHj4",
       "image": "https://i1.ytimg.com/vi/xfTNm1BeHj4/hqdefault.jpg",
       "kind": "video"
-    },
-    {
-      "platform": "substack",
-      "date": "2026-12-30T23:57:56.000Z",
-      "title": "Where Politics & Faith Meet (Dan Perdue) Part 1 of 2",
-      "text": "episode 020",
-      "url": "https://rocksolidman.substack.com/p/where-politics-and-faith-meet-dan",
-      "image": null,
-      "kind": "podcast"
-    },
-    {
-      "platform": "substack",
-      "date": "2026-12-22T00:01:16.000Z",
-      "title": "From Prison, To Losing a Child, to a New Life in Christ: A Redemption Story (Paul McIntyre Jr) Part 2 of 2",
-      "text": "episode 019",
-      "url": "https://rocksolidman.substack.com/p/from-prison-to-losing-a-child-to-af6",
-      "image": null,
-      "kind": "podcast"
-    },
-    {
-      "platform": "substack",
-      "date": "2026-12-15T02:50:06.000Z",
-      "title": "From Prison, to Losing a child, to a New Life in Christ: A Redemption Story (Paul McIntyre Jr) Part 1 of 2",
-      "text": "episode 018",
-      "url": "https://rocksolidman.substack.com/p/from-prison-to-losing-a-child-to",
-      "image": null,
-      "kind": "podcast"
-    },
-    {
-      "platform": "substack",
-      "date": "2026-12-08T00:01:09.000Z",
-      "title": "From Baseball Standout to Small Town Pastor: A Life That Didn’t Go As Planned",
-      "text": "Episode 017",
-      "url": "https://rocksolidman.substack.com/p/from-baseball-standout-to-small-town",
-      "image": null,
-      "kind": "podcast"
-    },
-    {
-      "platform": "substack",
-      "date": "2026-11-25T12:25:27.000Z",
-      "title": "“Who Is This That Calls Me Lord” (Part 2 of 2 with Dusty Foskey)",
-      "text": "episode 016",
-      "url": "https://rocksolidman.substack.com/p/who-is-this-that-calls-me-lord-part-09a",
-      "image": null,
-      "kind": "podcast"
-    },
-    {
-      "platform": "substack",
-      "date": "2026-11-17T03:28:04.000Z",
-      "title": "“Who Is This That Calls Me Lord” (Part 1 of 2 with Dusty Foskey)",
-      "text": "episode 015",
-      "url": "https://rocksolidman.substack.com/p/who-is-this-that-calls-me-lord-part",
-      "image": null,
-      "kind": "podcast"
     }
   ]
 }
